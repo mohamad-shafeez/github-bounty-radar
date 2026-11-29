@@ -7546,12 +7546,12 @@
       ],
       "issue_number": 101018,
       "job_id": "3d2042dfe613d886bf6c",
-      "last_seen_at": "2026-11-28T19:01:55Z",
+      "last_seen_at": "2026-11-29T07:46:52Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
@@ -7559,11 +7559,13 @@
           "External",
           "Engineering",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 48,
-        "title": "[$175] Report - When moving expense to another report after creating rule, \"Submit\" reappears",
+        "score": 62,
+        "title": "[$250] Report - When moving expense to another report after creating rule, \"Submit\" reappears",
         "trigger": [
+          "bounty_increased",
           "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/101018"
@@ -34624,6 +34626,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-11-29T04:30:07Z",
+  "updated_at": "2026-11-29T07:46:52Z",
   "version": 2
 }
