@@ -1903,6 +1903,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-27T20:52:37Z"
     },
+    "0e5d977c060c6ad4d89e": {
+      "artifacts": {},
+      "created_at": "2026-11-30T14:33:15Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-11-30T14:33:15Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-11-30T14:33:15Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108304,
+      "job_id": "0e5d977c060c6ad4d89e",
+      "last_seen_at": "2026-11-30T14:33:15Z",
+      "latest": {
+        "bounty": {
+          "amount": 125.0,
+          "currency": "$",
+          "pattern": "\"$125\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Weekly"
+        ],
+        "score": 55,
+        "title": "[$125] [Design polish] Use city scape background for chat empty states instead of skull illustration",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108304"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-11-30T14:33:15Z"
+    },
     "101f64a26c5c43de8cda": {
       "artifacts": {},
       "created_at": "2026-11-05T22:55:58Z",
@@ -2283,24 +2328,26 @@
       ],
       "issue_number": 107503,
       "job_id": "11a1abdc0ab044c85475",
-      "last_seen_at": "2026-11-20T12:13:37Z",
+      "last_seen_at": "2026-11-30T14:33:15Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 50,
-        "title": "[$175] Expense - Two system messages are shown on unreported expense after bulk editing attendees.",
+        "score": 62,
+        "title": "[$250] Expense - Two system messages are shown on unreported expense after bulk editing attendees.",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/107503"
       },
@@ -3738,24 +3785,26 @@
       ],
       "issue_number": 103802,
       "job_id": "1dc5f3a816cad98ca4b5",
-      "last_seen_at": "2026-10-12T22:53:17Z",
+      "last_seen_at": "2026-11-30T14:33:15Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 53,
-        "title": "[$175] Expense - Edit split when confirming delete expense of a split per diem expense",
+        "score": 68,
+        "title": "[$250] Expense - Edit split when confirming delete expense of a split per diem expense",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/103802"
       },
@@ -25339,6 +25388,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-12T12:55:58Z"
     },
+    "bb4ad797da950a11ffcb": {
+      "artifacts": {},
+      "created_at": "2026-11-30T14:33:15Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-11-30T14:33:15Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-11-30T14:33:15Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107357,
+      "job_id": "bb4ad797da950a11ffcb",
+      "last_seen_at": "2026-11-30T14:33:15Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Pressing Enter while focus is on the select all checkbox opens the topmost expense",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107357"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-11-30T14:33:15Z"
+    },
     "bbb0332fb95ac60a28fe": {
       "artifacts": {},
       "created_at": "2026-11-16T08:32:18Z",
@@ -34780,6 +34874,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-11-30T12:25:34Z",
+  "updated_at": "2026-11-30T14:33:15Z",
   "version": 2
 }
