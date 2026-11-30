@@ -2809,6 +2809,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-29T20:34:39Z"
     },
+    "15354b95cdbe12314122": {
+      "artifacts": {},
+      "created_at": "2026-11-30T03:46:38Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-11-30T03:46:38Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-11-30T03:46:38Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108282,
+      "job_id": "15354b95cdbe12314122",
+      "last_seen_at": "2026-11-30T03:46:38Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Sentry: APP-PPF] UpdateMoneyRequestDescription returns 402 Maximum Size Exceeded comment",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108282"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-11-30T03:46:38Z"
+    },
     "15f82e884c93b2c7e375": {
       "artifacts": {},
       "created_at": "2026-10-08T20:12:00Z",
@@ -17068,6 +17113,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-07T21:32:41Z"
     },
+    "85988166d9659486871d": {
+      "artifacts": {},
+      "created_at": "2026-11-30T03:46:38Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-11-30T03:46:38Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-11-30T03:46:38Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108281,
+      "job_id": "85988166d9659486871d",
+      "last_seen_at": "2026-11-30T03:46:38Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 53,
+        "title": "[$175] [Sentry: APP-PPW] TrackExpense submits empty draft expense and returns 666 (Missing currency)",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108281"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-11-30T03:46:38Z"
+    },
     "85c5cda0133d886eabea": {
       "artifacts": {},
       "created_at": "2026-11-19T06:26:04Z",
@@ -22311,6 +22400,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-26T22:55:29Z"
+    },
+    "ad81fff7ce55ca40cb3c": {
+      "artifacts": {},
+      "created_at": "2026-11-30T03:46:38Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-11-30T03:46:38Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-11-30T03:46:38Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108280,
+      "job_id": "ad81fff7ce55ca40cb3c",
+      "last_seen_at": "2026-11-30T03:46:38Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 59,
+        "title": "[$175] [Sentry: APP-PPH] Rotating a receipt can produce an upload over the 25 MB limit (ReplaceReceipt 666)",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108280"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-11-30T03:46:38Z"
     },
     "ada3ebde0bb5eed36905": {
       "artifacts": {},
@@ -34641,6 +34775,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-11-30T02:50:39Z",
+  "updated_at": "2026-11-30T03:46:38Z",
   "version": 2
 }
