@@ -136,6 +136,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-16T08:32:19Z"
     },
+    "00a0c4702848992649ce": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:32Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:32Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:32Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108386,
+      "job_id": "00a0c4702848992649ce",
+      "last_seen_at": "2026-12-01T04:56:32Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] LHN - Add chip disappears for an empty report after submitting another report",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108386"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:32Z"
+    },
     "00a2cb9d927872d59f2c": {
       "artifacts": {},
       "created_at": "2026-11-28T19:01:55Z",
@@ -1721,6 +1766,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T22:23:23Z"
     },
+    "0d1e9d07b49f7d82f751": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108342,
+      "job_id": "0d1e9d07b49f7d82f751",
+      "last_seen_at": "2026-12-01T04:56:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Remove `Onyx.connect()` for the key: `ONYXKEYS.NVP_ONBOARDING` in `src/libs/actions/Report/index.ts`",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108342"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:34Z"
+    },
     "0d975196e55217148966": {
       "artifacts": {},
       "created_at": "2026-10-13T10:37:56Z",
@@ -1947,6 +2039,53 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-30T14:33:15Z"
+    },
+    "0f8e75d8b32132cf3ce0": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108339,
+      "job_id": "0f8e75d8b32132cf3ce0",
+      "last_seen_at": "2026-12-01T04:56:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Remove `Onyx.connect()` for the key: `ONYXKEYS.COLLECTION.TRANSACTION_DRAFT` in `src/libs/actions/IOU/index.ts`",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108339"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:34Z"
     },
     "101f64a26c5c43de8cda": {
       "artifacts": {},
@@ -2491,6 +2630,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-13T21:58:39Z"
+    },
+    "13c5b3c45e68f076945e": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:32Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:32Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:32Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108266,
+      "job_id": "13c5b3c45e68f076945e",
+      "last_seen_at": "2026-12-01T04:56:32Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Not a priority",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Exploratory] Expense-Unable to change currency for expense created via shared image.",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108266"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:32Z"
     },
     "141dbd8ae0180abf1304": {
       "artifacts": {},
@@ -3583,6 +3768,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-23T10:20:59Z"
+    },
+    "1bfe189a9d9523ce921d": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:33Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:33Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:33Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108378,
+      "job_id": "1bfe189a9d9523ce921d",
+      "last_seen_at": "2026-12-01T04:56:33Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 54,
+        "title": "[$175] Bulk deleting thousands of categories blocks the JS thread",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108378"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:33Z"
     },
     "1bff489cb66e5748c1f3": {
       "artifacts": {},
@@ -7528,6 +7758,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-19T21:35:39Z"
     },
+    "3c4a6ac068f601347f13": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108338,
+      "job_id": "3c4a6ac068f601347f13",
+      "last_seen_at": "2026-12-01T04:56:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Remove `Onyx.connect()` for the key: `ONYXKEYS.SELF_DM_REPORT_ID` in `src/libs/ReportUtils.ts`",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108338"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:34Z"
+    },
     "3c687124b4fd8b2888c7": {
       "artifacts": {},
       "created_at": "2026-10-06T01:44:07Z",
@@ -7756,6 +8033,53 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T16:04:08Z"
+    },
+    "3e9bca626b9fc9e896d1": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:35Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:35Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:35Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108337,
+      "job_id": "3e9bca626b9fc9e896d1",
+      "last_seen_at": "2026-12-01T04:56:35Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Remove `Onyx.connect()` for the key: `ONYXKEYS.COLLECTION.POLICY_DRAFTS` in `src/libs/ReportUtils.ts`",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108337"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:35Z"
     },
     "3ece753232bff35d129e": {
       "artifacts": {},
@@ -15346,6 +15670,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-10T18:18:57Z"
     },
+    "76f9ce47fc26fd091b1c": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:32Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:32Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:32Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 106266,
+      "job_id": "76f9ce47fc26fd091b1c",
+      "last_seen_at": "2026-12-01T04:56:32Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 54,
+        "title": "[$175] - Bill - No option to edit, react, reply and delete message when right-clicked on sent message",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/106266"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:32Z"
+    },
     "77669a5344bb24a12282": {
       "artifacts": {},
       "created_at": "2026-10-12T16:04:10Z",
@@ -17475,6 +17845,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-17T17:58:07Z"
+    },
+    "86c0498e74ea3f813751": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:35Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:35Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:35Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108292,
+      "job_id": "86c0498e74ea3f813751",
+      "last_seen_at": "2026-12-01T04:56:35Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Internal",
+          "Bug"
+        ],
+        "score": 45,
+        "title": "[$175] Category tax prediction ignores Rules being off, so the tax rate flips after a category edit",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108292"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:35Z"
     },
     "86d193df352c05471be3": {
       "artifacts": {},
@@ -22039,6 +22455,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-14T02:22:52Z"
     },
+    "a83364f74cce10e77ddc": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:33Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:33Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:33Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108326,
+      "job_id": "a83364f74cce10e77ddc",
+      "last_seen_at": "2026-12-01T04:56:33Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Single-expense table view: add More menu toggle behind singleExpenseTableView beta",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108326"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:33Z"
+    },
     "a8ebed578d35d0a140d0": {
       "artifacts": {},
       "created_at": "2026-11-16T08:32:18Z",
@@ -23179,6 +23640,53 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T16:04:11Z"
+    },
+    "b4e4172475505000477b": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108340,
+      "job_id": "b4e4172475505000477b",
+      "last_seen_at": "2026-12-01T04:56:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Remove `Onyx.connect()` for the key: `ONYXKEYS.SESSION` in `src/libs/actions/IOU/index.ts`",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108340"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:34Z"
     },
     "b54bb640aee69ca3396c": {
       "artifacts": {},
@@ -24806,6 +25314,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-20T20:19:45Z"
+    },
+    "b7a43286cd3461850a98": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:33Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:33Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:33Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108346,
+      "job_id": "b7a43286cd3461850a98",
+      "last_seen_at": "2026-12-01T04:56:33Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] Performance - Avoid unnecessary Home, Settings and tab bar renders on workspace updates",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108346"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:33Z"
     },
     "b7ef4ebb888e02b742dc": {
       "artifacts": {},
@@ -28524,6 +29078,53 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T15:06:18Z"
+    },
+    "d174e778ae39ca82a753": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108341,
+      "job_id": "d174e778ae39ca82a753",
+      "last_seen_at": "2026-12-01T04:56:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Remove `Onyx.connect()` for the key: `ONYXKEYS.COLLECTION.REPORT` in `src/libs/actions/Report/index.ts`",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108341"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:34Z"
     },
     "d1f0440bd83a3e981296": {
       "artifacts": {},
@@ -33884,6 +34485,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-04T17:30:26Z"
     },
+    "f7e83d43246bf70ad205": {
+      "artifacts": {},
+      "created_at": "2026-12-01T04:56:33Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:56:33Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:56:33Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108357,
+      "job_id": "f7e83d43246bf70ad205",
+      "last_seen_at": "2026-12-01T04:56:33Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] Android - Chat - Whole screen redraws every frame while the phone lies still, doubling battery drain",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108357"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-01T04:56:33Z"
+    },
     "f80ed21e4b4f20090dc5": {
       "artifacts": {},
       "created_at": "2026-10-08T20:12:00Z",
@@ -34879,6 +35526,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-01T02:48:52Z",
+  "updated_at": "2026-12-01T04:56:35Z",
   "version": 2
 }
