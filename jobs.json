@@ -2040,6 +2040,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-30T14:33:15Z"
     },
+    "0e9cbed25a67d407f795": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108622,
+      "job_id": "0e9cbed25a67d407f795",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Account - App crashes when signing back into just closed account",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108622"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
+    },
     "0f8e75d8b32132cf3ce0": {
       "artifacts": {},
       "created_at": "2026-12-01T04:56:34Z",
@@ -2585,6 +2630,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-21T22:20:28Z"
+    },
+    "12b661c95acdc06ce13c": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108615,
+      "job_id": "12b661c95acdc06ce13c",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] [Auto] - Web - Category - Missing < (back button) next to the header of Category page",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108615"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
     },
     "136a2b0b89cf458be6fa": {
       "artifacts": {},
@@ -3721,6 +3811,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-19T22:52:38Z"
     },
+    "1a9aeb8e0d4a5980f4c0": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108620,
+      "job_id": "1a9aeb8e0d4a5980f4c0",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] Workflow-Approver still routed to workflow rule after deleting the rule offline",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108620"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
+    },
     "1af4bdb898f1e281c1d6": {
       "artifacts": {},
       "created_at": "2026-11-18T01:42:02Z",
@@ -3949,6 +4084,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-06T22:23:25Z"
+    },
+    "1c338f1920eee5312195": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108584,
+      "job_id": "1c338f1920eee5312195",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Inbox - Card expense stays as an unread Inbox row on web after it no longer needs action, until opened",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108584"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
     },
     "1c982203c3424b591b94": {
       "artifacts": {},
@@ -4676,6 +4856,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T16:04:09Z"
     },
+    "22449ab72c2e41167789": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108592,
+      "job_id": "22449ab72c2e41167789",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] BA-Unexpected error occurred for Onfido credentials after confirm personal information page",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108592"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
+    },
     "224ba1a68520d119bb1a": {
       "artifacts": {},
       "created_at": "2026-10-26T06:09:24Z",
@@ -4901,6 +5126,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-26T12:52:39Z"
+    },
+    "2508ab9ee7f1dfc0d12a": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:46Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:46Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:46Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108617,
+      "job_id": "2508ab9ee7f1dfc0d12a",
+      "last_seen_at": "2026-12-02T18:20:46Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Improvement"
+        ],
+        "score": 47,
+        "title": "[$175] List each exported company card expense in the QuickBooks Online export thread",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108617"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:46Z"
     },
     "2561d22eb3c6629f929d": {
       "artifacts": {},
@@ -6718,6 +6988,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-05T09:56:22Z"
+    },
+    "35141fb610c3fb004194": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108595,
+      "job_id": "35141fb610c3fb004194",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] BA - Not Here page appears when selecting Pay via Expensify offline during BA setup",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108595"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
     },
     "352327a3a813c28ee8bd": {
       "artifacts": {},
@@ -18902,6 +19217,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T08:09:37Z"
     },
+    "8be350252fc23700f5ca": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 95117,
+      "job_id": "8be350252fc23700f5ca",
+      "last_seen_at": "2026-12-02T18:20:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] BA - Duplicate confirmation modal appears when disconnecting bank account",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/95117"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:44Z"
+    },
     "8c16f78eb553045092b9": {
       "artifacts": {},
       "created_at": "2026-10-05T13:08:36Z",
@@ -20311,6 +20671,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-26T20:28:17Z"
     },
+    "9535d08eb30537705d4f": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108659,
+      "job_id": "9535d08eb30537705d4f",
+      "last_seen_at": "2026-12-02T18:20:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Needs Reproduction",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Unexpected error creating this chat. Please try again later.’ error message displayed when open or edit expense reports.",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108659"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:44Z"
+    },
     "9554b7240fbb44ed390b": {
       "artifacts": {},
       "created_at": "2026-10-05T13:08:36Z",
@@ -21219,6 +21625,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-04T22:48:38Z"
+    },
+    "9a41a3ea6b11eec0de46": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108616,
+      "job_id": "9a41a3ea6b11eec0de46",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Digits - Failed to export report to Digits via bulk Export",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108616"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
     },
     "9a5fc0c77183a915ea20": {
       "artifacts": {},
@@ -22595,6 +23046,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-01T20:37:48Z"
     },
+    "a611715e18f815d4aeab": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108625,
+      "job_id": "a611715e18f815d4aeab",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] [Auto] - Domain - Error appears after invite the new admin",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108625"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
+    },
     "a676881acc507e178d17": {
       "artifacts": {},
       "created_at": "2026-11-09T20:49:49Z",
@@ -23461,6 +23957,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-13T16:38:51Z"
     },
+    "aff3bd05f5e85b6024f2": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 106265,
+      "job_id": "aff3bd05f5e85b6024f2",
+      "last_seen_at": "2026-12-02T18:20:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Help Wanted",
+          "Bug"
+        ],
+        "score": 60,
+        "title": "[$175] - Bill - System message does not match when copied",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/106265"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:44Z"
+    },
     "b04edf99259e7c8bbda0": {
       "artifacts": {},
       "created_at": "2026-10-29T20:34:39Z",
@@ -23507,6 +24050,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-29T20:34:39Z"
+    },
+    "b09d03596e9e0d24cddb": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108488,
+      "job_id": "b09d03596e9e0d24cddb",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 47,
+        "title": "[$175] perf: stop the Saved searches section from rerendering on unrelated Onyx writes",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108488"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
     },
     "b1266ddcf66dae194129": {
       "artifacts": {},
@@ -27411,6 +28000,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-21T21:43:57Z"
     },
+    "c2cfe1cc5f883030bcdc": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108670,
+      "job_id": "c2cfe1cc5f883030bcdc",
+      "last_seen_at": "2026-12-02T18:20:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 58,
+        "title": "[$175] Decouple report action success feedback from the next primary action",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108670"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:44Z"
+    },
     "c3060bd5e76bbfc55dc9": {
       "artifacts": {},
       "created_at": "2026-10-07T16:37:37Z",
@@ -29868,6 +30501,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-24T17:55:40Z"
+    },
+    "d5000cbce3a42e453acd": {
+      "artifacts": {},
+      "created_at": "2026-12-02T18:20:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-02T18:20:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108581,
+      "job_id": "d5000cbce3a42e453acd",
+      "last_seen_at": "2026-12-02T18:20:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 125.0,
+          "currency": "$",
+          "pattern": "\"$125\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Improvement"
+        ],
+        "score": 50,
+        "title": "[$125] Add hover state for switch toggle",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108581"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-02T18:20:45Z"
     },
     "d5d889c79898a1ecafd7": {
       "artifacts": {},
@@ -36133,6 +36811,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-02T15:55:42Z",
+  "updated_at": "2026-12-02T18:20:46Z",
   "version": 2
 }
