@@ -11122,6 +11122,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-09T22:59:05Z"
     },
+    "4bf70dc0680efa23c506": {
+      "artifacts": {},
+      "created_at": "2026-12-05T01:25:17Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-05T01:25:17Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-05T01:25:17Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108496,
+      "job_id": "4bf70dc0680efa23c506",
+      "last_seen_at": "2026-12-05T01:25:17Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Wallet-Form not keep the value when close and open \"Add detail\" again",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108496"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-05T01:25:17Z"
+    },
     "4c00ae2290664f29a651": {
       "artifacts": {},
       "created_at": "2026-10-06T23:48:05Z",
@@ -13891,6 +13937,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-07T08:39:40Z"
     },
+    "6088afffa2e09d6d3ed7": {
+      "artifacts": {},
+      "created_at": "2026-12-05T01:25:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108408,
+      "job_id": "6088afffa2e09d6d3ed7",
+      "last_seen_at": "2026-12-05T01:25:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Web & iOS - Connections - Uber card does not show a loader when opening",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108408"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-05T01:25:16Z"
+    },
     "60b7c470593ba40f7011": {
       "artifacts": {},
       "created_at": "2026-10-06T23:48:05Z",
@@ -14026,6 +14118,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-04T22:48:37Z"
+    },
+    "61b4438529eb7e4a3e49": {
+      "artifacts": {},
+      "created_at": "2026-12-05T01:25:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108443,
+      "job_id": "61b4438529eb7e4a3e49",
+      "last_seen_at": "2026-12-05T01:25:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Trinet-Two approval flow show when set approval mode Basic approval, Final approver not owner",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108443"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-05T01:25:16Z"
     },
     "61e6c757ed8e238b0f5f": {
       "artifacts": {},
@@ -16621,6 +16759,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-17T19:21:44Z"
+    },
+    "746168bdbb70d11a1948": {
+      "artifacts": {},
+      "created_at": "2026-12-05T01:25:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108446,
+      "job_id": "746168bdbb70d11a1948",
+      "last_seen_at": "2026-12-05T01:25:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Distance - Distance rates toggle disabled without Commuter exclusions explanation",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108446"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-05T01:25:16Z"
     },
     "753daeff6744ab532bf8": {
       "artifacts": {},
@@ -29789,6 +29973,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-09T20:49:51Z"
     },
+    "c46da357ec9eb4cc5add": {
+      "artifacts": {},
+      "created_at": "2026-12-05T01:25:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108439,
+      "job_id": "c46da357ec9eb4cc5add",
+      "last_seen_at": "2026-12-05T01:25:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Hybrid - Expense - Search is not focused and the keyboard not open when tap Category",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108439"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-05T01:25:16Z"
+    },
     "c562de8520a6f43ca226": {
       "artifacts": {},
       "created_at": "2026-11-04T22:48:38Z",
@@ -31113,6 +31342,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-20T12:13:37Z"
+    },
+    "cda96a364ff1329c3bef": {
+      "artifacts": {},
+      "created_at": "2026-12-05T01:25:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-05T01:25:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108957,
+      "job_id": "cda96a364ff1329c3bef",
+      "last_seen_at": "2026-12-05T01:25:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Amount briefly displays an incorrect value before reverting to the correct amount",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108957"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-05T01:25:16Z"
     },
     "cdc3a9ac0ae6b33097af": {
       "artifacts": {},
@@ -38608,6 +38882,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-05T00:52:10Z",
+  "updated_at": "2026-12-05T01:25:17Z",
   "version": 2
 }
