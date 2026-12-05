@@ -24409,6 +24409,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-03T19:41:43Z"
     },
+    "a5de235871f142b5ce4a": {
+      "artifacts": {},
+      "created_at": "2026-12-05T18:14:01Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-05T18:14:01Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-05T18:14:01Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109006,
+      "job_id": "a5de235871f142b5ce4a",
+      "last_seen_at": "2026-12-05T18:14:01Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 55,
+        "title": "[$175] Insights Launch - Add persistent bottom-right product marketing window",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109006"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-05T18:14:01Z"
+    },
     "a611715e18f815d4aeab": {
       "artifacts": {},
       "created_at": "2026-12-02T18:20:45Z",
@@ -38892,6 +38936,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-05T17:27:00Z",
+  "updated_at": "2026-12-05T18:14:01Z",
   "version": 2
 }
