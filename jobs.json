@@ -774,6 +774,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-14T15:25:41Z"
     },
+    "06772b039876b4af3601": {
+      "artifacts": {},
+      "created_at": "2026-12-07T14:17:47Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-07T14:17:47Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "bounty_added"
+          ]
+        },
+        {
+          "at": "2026-12-07T14:17:47Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 101766,
+      "job_id": "06772b039876b4af3601",
+      "last_seen_at": "2026-12-07T14:17:47Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Weekly",
+          "Internal",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Expense -  Not here error when trying to add category to submit to employer flow",
+        "trigger": [
+          "bounty_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/101766"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-07T14:17:47Z"
+    },
     "0678f52f7f047a3376d6": {
       "artifacts": {},
       "created_at": "2026-10-27T22:25:17Z",
@@ -13347,6 +13394,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-04T18:49:20Z"
     },
+    "5d0c384ce5a69afd4dae": {
+      "artifacts": {},
+      "created_at": "2026-12-07T14:17:47Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-07T14:17:47Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-07T14:17:47Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109073,
+      "job_id": "5d0c384ce5a69afd4dae",
+      "last_seen_at": "2026-12-07T14:17:47Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 53,
+        "title": "[$175] Concierge doesn't whisper the shipping address to the cardholder when an admin issues a physical Expensify Card with a non-US address",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109073"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-07T14:17:47Z"
+    },
     "5de05bce2f7511444adb": {
       "artifacts": {},
       "created_at": "2026-10-22T22:25:57Z",
@@ -14184,24 +14275,25 @@
       ],
       "issue_number": 108443,
       "job_id": "61b4438529eb7e4a3e49",
-      "last_seen_at": "2026-12-05T01:25:16Z",
+      "last_seen_at": "2026-12-07T14:17:46Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
-          "Overdue",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 53,
-        "title": "[$175] Trinet-Two approval flow show when set approval mode Basic approval, Final approver not owner",
+        "score": 62,
+        "title": "[$250] Trinet-Two approval flow show when set approval mode Basic approval, Final approver not owner",
         "trigger": [
+          "bounty_increased",
           "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/108443"
@@ -39011,6 +39103,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-07T12:03:27Z",
+  "updated_at": "2026-12-07T14:17:47Z",
   "version": 2
 }
