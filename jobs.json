@@ -14896,6 +14896,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T15:23:37Z"
     },
+    "67337377a702ce5f459b": {
+      "artifacts": {},
+      "created_at": "2026-12-08T14:52:03Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-08T14:52:03Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-08T14:52:03Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109287,
+      "job_id": "67337377a702ce5f459b",
+      "last_seen_at": "2026-12-08T14:52:03Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "DeployBlockerCash",
+          "External",
+          "Engineering",
+          "Hourly",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] iPhone Duo - Expensify Classic - Settings button opens camera",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109287"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-08T14:52:03Z"
+    },
     "6762318f8695b8c28fb4": {
       "artifacts": {},
       "created_at": "2026-10-07T16:37:38Z",
@@ -19688,12 +19735,12 @@
       ],
       "issue_number": 108504,
       "job_id": "8766d8af6dfe75d7123e",
-      "last_seen_at": "2026-12-01T23:24:13Z",
+      "last_seen_at": "2026-12-08T14:52:02Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
@@ -19702,12 +19749,15 @@
           "Engineering",
           "Daily",
           "Improvement",
+          "Help Wanted",
+          "Overdue",
           "Bug"
         ],
-        "score": 50,
-        "title": "[$175] Android - Text selection background does not select entire message containing a room mention",
+        "score": 68,
+        "title": "[$250] Android - Text selection background does not select entire message containing a room mention",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/108504"
       },
@@ -25412,6 +25462,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-09T22:59:05Z"
+    },
+    "ade7bbbcb9a6d79cf1f6": {
+      "artifacts": {},
+      "created_at": "2026-12-08T14:52:02Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-08T14:52:02Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-08T14:52:02Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109286,
+      "job_id": "ade7bbbcb9a6d79cf1f6",
+      "last_seen_at": "2026-12-08T14:52:02Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Company cards - Workspace admins cannot delete unreported third-party card expenses",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109286"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-08T14:52:02Z"
     },
     "ae44d073602e38ffd76b": {
       "artifacts": {},
@@ -38027,6 +38122,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-27T18:20:58Z"
     },
+    "f7934e70336c73e42949": {
+      "artifacts": {},
+      "created_at": "2026-12-08T14:52:03Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-08T14:52:03Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-08T14:52:03Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109160,
+      "job_id": "f7934e70336c73e42949",
+      "last_seen_at": "2026-12-08T14:52:03Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] Plaid company cards lose the bank logo after assignment",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109160"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-08T14:52:03Z"
+    },
     "f7cea5a2d57066354ee6": {
       "artifacts": {},
       "created_at": "2026-11-04T17:30:26Z",
@@ -39204,6 +39344,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-08T12:25:08Z",
+  "updated_at": "2026-12-08T14:52:03Z",
   "version": 2
 }
