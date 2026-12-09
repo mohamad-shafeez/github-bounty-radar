@@ -911,6 +911,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-20T03:45:19Z"
     },
+    "06bbd4e3434974453265": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108392,
+      "job_id": "06bbd4e3434974453265",
+      "last_seen_at": "2026-12-09T12:35:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-08] Payment issue for E/App PR#107541",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108392"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:44Z"
+    },
     "06d993fb113f392bcd83": {
       "artifacts": {},
       "created_at": "2026-11-18T23:59:14Z",
@@ -1997,6 +2043,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-05T21:15:25Z"
     },
+    "0e0761af73df46a5f5b0": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108037,
+      "job_id": "0e0761af73df46a5f5b0",
+      "last_seen_at": "2026-12-09T12:35:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-08] Payment issue for TaduJR — attachment URL crash fix review",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108037"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:44Z"
+    },
     "0e20021ee4fc2b679ed5": {
       "artifacts": {},
       "created_at": "2026-10-12T22:53:17Z",
@@ -2997,6 +3089,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-18T17:59:10Z"
+    },
+    "147c14cbfedf816bbb73": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107887,
+      "job_id": "147c14cbfedf816bbb73",
+      "last_seen_at": "2026-12-09T12:35:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-08] perf: skip emoji parsing work on composer keystrokes without emoji",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107887"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:44Z"
     },
     "149d61cfaf2e22e3dc09": {
       "artifacts": {},
@@ -6902,6 +7040,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-07T03:50:15Z"
     },
+    "2fc4a1dd7e3c0b5a992d": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 104722,
+      "job_id": "2fc4a1dd7e3c0b5a992d",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 43,
+        "title": "[$175] [Due for payment 2026-12-08] Restore || fallbacks changed to ?? by lint fixes in CopyPolicySettingsUtils and CardFeedUtils",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/104722"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
+    },
     "30074e670130d6f44287": {
       "artifacts": {},
       "created_at": "2026-11-16T08:32:19Z",
@@ -9531,6 +9714,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-13T17:47:13Z"
+    },
+    "40d32b0f97fde032ce9f": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109368,
+      "job_id": "40d32b0f97fde032ce9f",
+      "last_seen_at": "2026-12-09T12:35:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 50,
+        "title": "[$175] [Sentry: APP-Q1K] HTML paste with a linked image throws in composer parser",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109368"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:44Z"
     },
     "40d50c0ddb328ef5bd92": {
       "artifacts": {},
@@ -12991,6 +13219,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-20T20:19:45Z"
     },
+    "5809899ad11aed8b98ac": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108391,
+      "job_id": "5809899ad11aed8b98ac",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-08] Payment issue for E/App PR#107871",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108391"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
+    },
     "5862a00e1a393c575267": {
       "artifacts": {},
       "created_at": "2026-12-09T01:01:34Z",
@@ -13844,6 +14118,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-16T08:32:18Z"
+    },
+    "5edf1c11259ecb4257fa": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 106766,
+      "job_id": "5edf1c11259ecb4257fa",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 43,
+        "title": "[$175] [Due for payment 2026-11-23] Remove disabled URL link-preview dead code",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/106766"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
     },
     "5f2cd9ebee67389a3716": {
       "artifacts": {},
@@ -16626,6 +16945,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-14T22:33:19Z"
     },
+    "706ae50849d7b0a426be": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 106642,
+      "job_id": "706ae50849d7b0a426be",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 47,
+        "title": "[$175] [Due for payment 2026-12-04] Drop react-native-skia patches",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/106642"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
+    },
     "7075e4f508b8d9191ac4": {
       "artifacts": {},
       "created_at": "2026-11-12T12:55:59Z",
@@ -17082,6 +17446,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-04T17:30:27Z"
+    },
+    "7416ff485b54e30a27f8": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 106420,
+      "job_id": "7416ff485b54e30a27f8",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 47,
+        "title": "[$175] [Due for payment 2026-11-18] Remove dead USD step state and unattached ref from ReimbursementAccountPage",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/106420"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
     },
     "74252a8fcb70ae42e0eb": {
       "artifacts": {},
@@ -18448,6 +18858,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-06T22:23:26Z"
     },
+    "7f8673f3f5d8cd185850": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108950,
+      "job_id": "7f8673f3f5d8cd185850",
+      "last_seen_at": "2026-12-09T12:35:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 54,
+        "title": "[$175] Android - Expense - Focus while editing field is lost after backgrounding and reopening app",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108950"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:44Z"
+    },
     "7f91a11276a78b6e0302": {
       "artifacts": {},
       "created_at": "2026-10-07T16:37:37Z",
@@ -18853,6 +19309,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T22:53:18Z"
+    },
+    "824ca090c15df68eae88": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 106649,
+      "job_id": "824ca090c15df68eae88",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 43,
+        "title": "[$175] [Due for payment 2026-11-23] [Performance] Recompute only changed reports in visibleReportActions and sortedReportActions",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/106649"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
     },
     "82b6d2b5ee263c598155": {
       "artifacts": {},
@@ -21129,6 +21630,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-23T15:12:36Z"
     },
+    "8f47861bcc734770cc42": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109386,
+      "job_id": "8f47861bcc734770cc42",
+      "last_seen_at": "2026-12-09T12:35:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] [Due for payment 2026-12-09] C+ small-fix tracking: Disable Save when the selected approver becomes unavailable",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109386"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:44Z"
+    },
     "8f5b451f44d0650a2e4b": {
       "artifacts": {},
       "created_at": "2026-11-16T08:32:18Z",
@@ -23357,6 +23904,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T23:48:04Z"
+    },
+    "9ad9f7e701bf590e38cc": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108014,
+      "job_id": "9ad9f7e701bf590e38cc",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 47,
+        "title": "[$175] [Due for payment 2026-12-08] Optimize expensive Lottie assets for Concierge and Desk and remove unused animations",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108014"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
     },
     "9b118b35ad6328edf0a3": {
       "artifacts": {},
@@ -35092,6 +35685,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-07T21:32:41Z"
     },
+    "e40af943773457a18449": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 106410,
+      "job_id": "e40af943773457a18449",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 43,
+        "title": "[$175] [Due for payment 2026-11-18] [Perf] Stop room mentions from re-rendering on unrelated report updates",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/106410"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
+    },
     "e417dedd1fd71909af2e": {
       "artifacts": {},
       "created_at": "2026-11-21T21:43:56Z",
@@ -38543,6 +39182,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-08T20:12:00Z"
     },
+    "f8420962bd7a64866b98": {
+      "artifacts": {},
+      "created_at": "2026-12-09T12:35:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T12:35:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108224,
+      "job_id": "f8420962bd7a64866b98",
+      "last_seen_at": "2026-12-09T12:35:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-08] Avoid unnecessary approval rules scans when computing the Submit to-do bucket",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108224"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T12:35:45Z"
+    },
     "f8568b92537339e47876": {
       "artifacts": {},
       "created_at": "2026-11-13T01:27:01Z",
@@ -39585,6 +40270,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-09T07:56:14Z",
+  "updated_at": "2026-12-09T12:35:46Z",
   "version": 2
 }
