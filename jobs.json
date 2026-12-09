@@ -5267,6 +5267,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-26T06:09:24Z"
     },
+    "23525e3b10403831ee5d": {
+      "artifacts": {},
+      "created_at": "2026-12-09T01:01:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108394,
+      "job_id": "23525e3b10403831ee5d",
+      "last_seen_at": "2026-12-09T01:01:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 65,
+        "title": "[$175] [Due for payment 2026-12-08] Payment issue for E/App PR#107945",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108394"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T01:01:34Z"
+    },
     "238940c669dbab14e927": {
       "artifacts": {},
       "created_at": "2026-11-16T08:32:18Z",
@@ -12945,6 +12991,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-20T20:19:45Z"
     },
+    "5862a00e1a393c575267": {
+      "artifacts": {},
+      "created_at": "2026-12-09T01:01:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109215,
+      "job_id": "5862a00e1a393c575267",
+      "last_seen_at": "2026-12-09T01:01:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 43,
+        "title": "[$175] Android - Attachments - Infinite loading when uploading multiple Photos",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109215"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T01:01:34Z"
+    },
     "5881d214823e9e1c77be": {
       "artifacts": {},
       "created_at": "2026-11-07T02:03:40Z",
@@ -15762,6 +15854,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-13T08:26:48Z"
+    },
+    "6d00ee581466537c1073": {
+      "artifacts": {},
+      "created_at": "2026-12-09T01:01:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108411,
+      "job_id": "6d00ee581466537c1073",
+      "last_seen_at": "2026-12-09T01:01:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] [DEV] Classic's camera crashes on Apple Silicon",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108411"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T01:01:34Z"
     },
     "6d14b1c6c76837f47176": {
       "artifacts": {},
@@ -28992,6 +29130,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-16T08:32:18Z"
     },
+    "bbb881d8b49e5bb290f4": {
+      "artifacts": {},
+      "created_at": "2026-12-09T01:01:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109141,
+      "job_id": "bbb881d8b49e5bb290f4",
+      "last_seen_at": "2026-12-09T01:01:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "NewFeature",
+          "Melvin Triage"
+        ],
+        "score": 40,
+        "title": "[$175] Edit the report title inline in the Details panel",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109141"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T01:01:34Z"
+    },
     "bbf28a87a6f8fa7b64ea": {
       "artifacts": {},
       "created_at": "2026-10-09T00:22:00Z",
@@ -31352,6 +31536,53 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-04T18:40:21Z"
+    },
+    "cc1b793e27c08b738afa": {
+      "artifacts": {},
+      "created_at": "2026-12-09T01:01:34Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-09T01:01:34Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109345,
+      "job_id": "cc1b793e27c08b738afa",
+      "last_seen_at": "2026-12-09T01:01:34Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Needs Reproduction",
+          "Bug",
+          "Hot Pick"
+        ],
+        "score": 53,
+        "title": "[$175] Web - New Expensify fails to load on production (new.expensify.com): heicTo bundle returns 500, then MIME type error; staging works",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109345"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-09T01:01:34Z"
     },
     "cc1e6d84ad648ad4462c": {
       "artifacts": {},
@@ -39349,6 +39580,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-08T23:40:07Z",
+  "updated_at": "2026-12-09T01:01:34Z",
   "version": 2
 }
