@@ -545,6 +545,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-05T13:08:36Z"
     },
+    "046dc6c8b99c290de3ab": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:15Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109524,
+      "job_id": "046dc6c8b99c290de3ab",
+      "last_seen_at": "2026-12-10T03:34:15Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Account - Subscription tab is not removed after archiving workspace",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109524"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:15Z"
+    },
     "04c9ff4860e928ec2869": {
       "artifacts": {},
       "created_at": "2026-10-23T22:09:38Z",
@@ -5953,6 +5998,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-14T09:07:22Z"
     },
+    "274e2d6ac94c0a2459d3": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:15Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108960,
+      "job_id": "274e2d6ac94c0a2459d3",
+      "last_seen_at": "2026-12-10T03:34:15Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Update shows changed the description to \"\" when edit description by mentioning user",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108960"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:15Z"
+    },
     "279c73ddfee2b3915c80": {
       "artifacts": {},
       "created_at": "2026-11-21T08:44:02Z",
@@ -7765,6 +7855,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T17:21:19Z"
     },
+    "357ae2a69507cb427fa9": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:14Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:14Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:14Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109485,
+      "job_id": "357ae2a69507cb427fa9",
+      "last_seen_at": "2026-12-10T03:34:14Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 57,
+        "title": "[$175] Classic pricing – Submit workspace option unavailable when only archived paid workspaces remain",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109485"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:14Z"
+    },
     "35bcd57fbfb8b9d3fc82": {
       "artifacts": {},
       "created_at": "2026-11-11T10:13:34Z",
@@ -9077,6 +9211,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T01:44:07Z"
+    },
+    "3c9df2e00c40ae80f632": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108478,
+      "job_id": "3c9df2e00c40ae80f632",
+      "last_seen_at": "2026-12-10T03:34:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] iPhone Duo - Share page does not open when image is shared to Expensify while on split view",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108478"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:16Z"
     },
     "3cf235338e2496cd1679": {
       "artifacts": {},
@@ -10713,6 +10893,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-04T17:30:26Z"
     },
+    "481c384f9b142f46c7de": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:15Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109067,
+      "job_id": "481c384f9b142f46c7de",
+      "last_seen_at": "2026-12-10T03:34:15Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Spends-Unapproved expense has empty merchant disappears after click on \"Needs approval\"",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109067"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:15Z"
+    },
     "481cf95d745e02abfd1b": {
       "artifacts": {},
       "created_at": "2026-11-23T22:32:04Z",
@@ -11307,6 +11532,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-26T18:53:51Z"
+    },
+    "4b689858504e2d9eb337": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109102,
+      "job_id": "4b689858504e2d9eb337",
+      "last_seen_at": "2026-12-10T03:34:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Web-Expense- Tooltip on truncated Merchant/Category names disappear after scrolling",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109102"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:16Z"
     },
     "4b8064d727856b2a2879": {
       "artifacts": {},
@@ -12304,6 +12574,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-26T12:52:39Z"
+    },
+    "4f99fc4fefdb8edd6b17": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:17Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:17Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:17Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109467,
+      "job_id": "4f99fc4fefdb8edd6b17",
+      "last_seen_at": "2026-12-10T03:34:17Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 50,
+        "title": "[$175] [Sentry: APP-Q4A] Bulk duplicate expenses reuse stale optimistic self-DM ID, TrackExpense returns 404",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109467"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:17Z"
     },
     "4fa7fa1ddbd142bb52ce": {
       "artifacts": {},
@@ -17174,6 +17489,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T16:04:09Z"
     },
+    "728b62a0e8fdb573f3fb": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:17Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:17Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:17Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109473,
+      "job_id": "728b62a0e8fdb573f3fb",
+      "last_seen_at": "2026-12-10T03:34:17Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] Company Card - Card name edit errors missing from table",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109473"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:17Z"
+    },
     "72d07e3d2e31af368a78": {
       "artifacts": {},
       "created_at": "2026-10-19T21:35:39Z",
@@ -18716,6 +19076,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-19T17:18:51Z"
+    },
+    "7e9e86f5409467bcf966": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108473,
+      "job_id": "7e9e86f5409467bcf966",
+      "last_seen_at": "2026-12-10T03:34:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Keyboard not auto-open on magic code tab",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108473"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:16Z"
     },
     "7ee2d0e2914df1436181": {
       "artifacts": {},
@@ -21812,6 +22218,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-04T18:49:20Z"
     },
+    "9073dd8d17fb50b75140": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:17Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:17Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:17Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109418,
+      "job_id": "9073dd8d17fb50b75140",
+      "last_seen_at": "2026-12-10T03:34:17Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "NewFeature",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] [Feature Request] Attendees - Allow pasting a comma-separated list in the attendee picker to add multiple attendees at once",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109418"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:17Z"
+    },
     "91118ca6604b6a0dad7f": {
       "artifacts": {},
       "created_at": "2026-11-04T17:30:26Z",
@@ -24358,6 +24810,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-09T13:29:16Z"
+    },
+    "9d25604e937bb7881c37": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:15Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109162,
+      "job_id": "9d25604e937bb7881c37",
+      "last_seen_at": "2026-12-10T03:34:15Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Search - Thin hairline stroke/outline visible around the green dot on the Display options button when display options are set on Expenses/Reports",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109162"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:15Z"
     },
     "9d5aff6bff61ddb84bb9": {
       "artifacts": {},
@@ -29418,6 +29915,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-28T01:30:10Z"
     },
+    "ba3e7e72ec8fbe425390": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:17Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:17Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:17Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109466,
+      "job_id": "ba3e7e72ec8fbe425390",
+      "last_seen_at": "2026-12-10T03:34:17Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 50,
+        "title": "[$175] [Sentry: APP-Q55] navigator.permissions undefined throws in LocationPermission on scan step",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109466"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:17Z"
+    },
     "ba683eafec9e9dd9f045": {
       "artifacts": {},
       "created_at": "2026-11-13T16:38:50Z",
@@ -30009,6 +30551,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-19T22:52:38Z"
+    },
+    "bd3885c8fffb770e6290": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:16Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:16Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:16Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109497,
+      "job_id": "bd3885c8fffb770e6290",
+      "last_seen_at": "2026-12-10T03:34:16Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Web — Workspaces row menu closes when resizing across 1024px",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109497"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:16Z"
     },
     "bd44854e899a1ddea1e8": {
       "artifacts": {},
@@ -33460,6 +34047,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-04T18:49:21Z"
+    },
+    "d4440761671d100f7923": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:15Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:15Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108954,
+      "job_id": "d4440761671d100f7923",
+      "last_seen_at": "2026-12-10T03:34:15Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Back button + title is shown on the success screen after upgrade",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108954"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:15Z"
     },
     "d48b8a1842ef67bb9b6d": {
       "artifacts": {},
@@ -39280,6 +39912,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-13T01:27:01Z"
     },
+    "f867ca96661ba0ca2f0a": {
+      "artifacts": {},
+      "created_at": "2026-12-10T03:34:14Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-10T03:34:14Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-10T03:34:14Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109464,
+      "job_id": "f867ca96661ba0ca2f0a",
+      "last_seen_at": "2026-12-10T03:34:14Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 57,
+        "title": "[$175] [Sentry: APP-Q52] iOS crash: collection mutated while enumerated in RNSScreenStackHeaderConfig",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109464"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-10T03:34:14Z"
+    },
     "f876d298b48a543559df": {
       "artifacts": {},
       "created_at": "2026-12-04T09:59:38Z",
@@ -40275,6 +40952,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-09T22:59:04Z",
+  "updated_at": "2026-12-10T03:34:17Z",
   "version": 2
 }
