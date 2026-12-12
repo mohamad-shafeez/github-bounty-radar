@@ -5539,6 +5539,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T16:04:09Z"
     },
+    "2169e10b526ca2470922": {
+      "artifacts": {},
+      "created_at": "2026-12-12T17:21:49Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107302,
+      "job_id": "2169e10b526ca2470922",
+      "last_seen_at": "2026-12-12T17:21:49Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue",
+          "Bug"
+        ],
+        "score": 43,
+        "title": "[$175] Pay report - \"Pay only..\" amount is the same as report total when one expense is held",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107302"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-12T17:21:49Z"
+    },
     "22449ab72c2e41167789": {
       "artifacts": {},
       "created_at": "2026-12-02T18:20:45Z",
@@ -11387,6 +11433,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-23T22:32:04Z"
     },
+    "486cf3a6a08b209b3e5c": {
+      "artifacts": {},
+      "created_at": "2026-12-12T17:21:49Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109256,
+      "job_id": "486cf3a6a08b209b3e5c",
+      "last_seen_at": "2026-12-12T17:21:49Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] Android - Spend - Expenses with 2 violations is missing in violation group",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109256"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-12T17:21:49Z"
+    },
     "48721093027cb458f3cc": {
       "artifacts": {},
       "created_at": "2026-12-12T02:42:46Z",
@@ -14165,6 +14257,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-26T20:28:18Z"
     },
+    "57e1761f5d2a74b71850": {
+      "artifacts": {},
+      "created_at": "2026-12-12T17:21:49Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109421,
+      "job_id": "57e1761f5d2a74b71850",
+      "last_seen_at": "2026-12-12T17:21:49Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 54,
+        "title": "[$175] [Exploratory] AU - Some toggles (e.g. eReceipts) are disabled when create Control workspace",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109421"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-12T17:21:49Z"
+    },
     "57e20c810a23f92b0ab2": {
       "artifacts": {},
       "created_at": "2026-11-20T20:19:45Z",
@@ -15473,6 +15611,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-15T10:02:51Z"
+    },
+    "6043157b4f5e7a7f9909": {
+      "artifacts": {},
+      "created_at": "2026-12-12T17:21:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:21:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-12T17:21:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109660,
+      "job_id": "6043157b4f5e7a7f9909",
+      "last_seen_at": "2026-12-12T17:21:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 40,
+        "title": "[$175] Scan - \"Page 1 of 3\" badge flickers while navigating through receipts pages.",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109660"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-12T17:21:50Z"
     },
     "606eab284c156aea832a": {
       "artifacts": {},
@@ -35737,6 +35921,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T02:23:08Z"
     },
+    "d2c9a06296051c1ed283": {
+      "artifacts": {},
+      "created_at": "2026-12-12T17:21:49Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109100,
+      "job_id": "d2c9a06296051c1ed283",
+      "last_seen_at": "2026-12-12T17:21:49Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] Room - No system message link in the admin room after invite member to new room",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109100"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-12T17:21:49Z"
+    },
     "d34cbc5a422ab01930e6": {
       "artifacts": {},
       "created_at": "2026-12-04T18:49:21Z",
@@ -37556,6 +37786,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T17:21:19Z"
+    },
+    "df269214e473b28185ab": {
+      "artifacts": {},
+      "created_at": "2026-12-12T17:21:49Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109663,
+      "job_id": "df269214e473b28185ab",
+      "last_seen_at": "2026-12-12T17:21:49Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 40,
+        "title": "[$175] Android - Scan - After tapping page count and Add image, not here page opens",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109663"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-12T17:21:49Z"
     },
     "df729f0ae077e779a57d": {
       "artifacts": {},
@@ -40418,6 +40694,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-26T12:52:39Z"
     },
+    "f17c2d480ad9452d1ddf": {
+      "artifacts": {},
+      "created_at": "2026-12-12T17:21:49Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-12T17:21:49Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108105,
+      "job_id": "f17c2d480ad9452d1ddf",
+      "last_seen_at": "2026-12-12T17:21:49Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 43,
+        "title": "[$175] Spend - Filter chips sync between browser tabs",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108105"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-12T17:21:49Z"
+    },
     "f1b4b7945f99b69aefa4": {
       "artifacts": {},
       "created_at": "2026-12-01T23:24:12Z",
@@ -42960,6 +43281,6 @@
       "updated_at": "2026-11-17T19:21:44Z"
     }
   },
-  "updated_at": "2026-12-12T10:57:42Z",
+  "updated_at": "2026-12-12T17:21:50Z",
   "version": 2
 }
