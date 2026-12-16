@@ -1360,6 +1360,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-05T21:15:24Z"
     },
+    "083a41e0cc6e673862c1": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110093,
+      "job_id": "083a41e0cc6e673862c1",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 54,
+        "title": "[$175] [Submit] Record Submit intent and suppress the free plan prompt after requesting to join a company workspace",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110093"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
+    },
     "0861a7cf1c06649c1df7": {
       "artifacts": {},
       "created_at": "2026-11-10T02:58:42Z",
@@ -4813,6 +4857,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T10:21:34Z"
     },
+    "1ceab1c14f64c93b11aa": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110059,
+      "job_id": "1ceab1c14f64c93b11aa",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Can't move focus to the table Display button with VoiceOver",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110059"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
+    },
     "1d31f0969c6d42019575": {
       "artifacts": {},
       "created_at": "2026-10-09T18:55:42Z",
@@ -5674,6 +5763,53 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-12T17:21:49Z"
+    },
+    "2227cb1e3406757ce331": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 100003,
+      "job_id": "2227cb1e3406757ce331",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment",
+          "Skip Payment"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-16] Turn on the R8 optimizer for Android",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/100003"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
     },
     "22449ab72c2e41167789": {
       "artifacts": {},
@@ -6719,6 +6855,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-16T18:50:19Z"
+    },
+    "28b68cbc65f1ae6f7ece": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110081,
+      "job_id": "28b68cbc65f1ae6f7ece",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Rulebot Text Appears Significantly Larger Than Expected on Mobile",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110081"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
     },
     "29e8827b666c63bff0b6": {
       "artifacts": {},
@@ -7851,6 +8032,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T09:44:10Z"
     },
+    "33734f56bef7c430e2eb": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107455,
+      "job_id": "33734f56bef7c430e2eb",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-15] Replace nested collection scans with Map/Set lookups across the App",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107455"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
+    },
     "33c69bf3f205c6c50cc8": {
       "artifacts": {},
       "created_at": "2026-10-29T20:34:39Z",
@@ -8843,6 +9069,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-16T08:32:18Z"
+    },
+    "37fc05945c427df983ad": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109838,
+      "job_id": "37fc05945c427df983ad",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "NewFeature"
+        ],
+        "score": 48,
+        "title": "[$175] [CFI] Add adjustable zoom controls to the receipt viewer on web",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109838"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
     },
     "38028ade77745d43eed5": {
       "artifacts": {},
@@ -16616,6 +16887,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-09T18:55:42Z"
     },
+    "66c48ad4780a65022f24": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109469,
+      "job_id": "66c48ad4780a65022f24",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue",
+          "Bug",
+          "Melvin Triage"
+        ],
+        "score": 48,
+        "title": "[$175] Copilot - Inbox list is malformed when I switch to co-pilot mode",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109469"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
+    },
     "66ed9d0a50646e3cb49e": {
       "artifacts": {},
       "created_at": "2026-12-10T18:50:20Z",
@@ -17958,24 +18276,26 @@
       ],
       "issue_number": 108013,
       "job_id": "6dfbb58e160d6f1b446e",
-      "last_seen_at": "2026-11-25T20:06:09Z",
+      "last_seen_at": "2026-12-16T03:07:23Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 53,
-        "title": "[$175] Android - Rules - Create agent and Save buttons are hidden behind the keyboard",
+        "score": 68,
+        "title": "[$250] Android - Rules - Create agent and Save buttons are hidden behind the keyboard",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/108013"
       },
@@ -24126,6 +24446,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-18T17:59:11Z"
     },
+    "91f311c1608a5c729963": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108839,
+      "job_id": "91f311c1608a5c729963",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-15] Android – Inbox tooltip causes continuous redraws and excessive battery drain",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108839"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
+    },
     "9228d0ff436ad55cdc01": {
       "artifacts": {},
       "created_at": "2026-10-22T10:21:34Z",
@@ -24531,6 +24896,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-14T10:07:45Z"
+    },
+    "934ce9b5df39c799d064": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110100,
+      "job_id": "934ce9b5df39c799d064",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Remove \"plain English\" from the Describe your search and Describe your rule text in all languages",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110100"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
     },
     "9366e1bea860d52749ed": {
       "artifacts": {},
@@ -31612,23 +32022,23 @@
       ],
       "issue_number": 108709,
       "job_id": "b7920be397e6f58fd23d",
-      "last_seen_at": "2026-12-04T09:59:38Z",
+      "last_seen_at": "2026-12-16T03:07:23Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 275.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$275\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
-          "Daily"
+          "Weekly"
         ],
-        "score": 45,
-        "title": "[$175] Explain why the non-reimbursable report payment setting is locked",
+        "score": 51,
+        "title": "[Due for payment 2026-12-21] [$275] Explain why the non-reimbursable report payment setting is locked",
         "trigger": [
-          "new_issue"
+          "bounty_increased"
         ],
         "url": "https://github.com/Expensify/App/issues/108709"
       },
@@ -32493,6 +32903,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-09T01:01:34Z"
+    },
+    "bbc2d43c1b3de2f3dc95": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110084,
+      "job_id": "bbc2d43c1b3de2f3dc95",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Admin Not Receiving Notifications for Messages Posted in the Admins Room",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110084"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
     },
     "bbf28a87a6f8fa7b64ea": {
       "artifacts": {},
@@ -35036,6 +35491,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T16:04:09Z"
+    },
+    "cb6bfb571731dd16eed1": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107231,
+      "job_id": "cb6bfb571731dd16eed1",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Onboarding - Submit button is hidden behind keyboard when First name or Last name is focused on mWeb/iOS",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107231"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
     },
     "cbac907f5d97a5d726db": {
       "artifacts": {},
@@ -40268,6 +40769,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-12T02:42:47Z"
     },
+    "eacdb6a9b8feb9297cd5": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110086,
+      "job_id": "eacdb6a9b8feb9297cd5",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Web - Workflow backwards compatibility - OD submissions Off instead of remain Instant",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110086"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
+    },
     "eb2fd30e4e1f6219bdfc": {
       "artifacts": {},
       "created_at": "2026-11-07T08:39:40Z",
@@ -44081,8 +44627,53 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-17T19:21:44Z"
+    },
+    "ffd543f5864978bd7e5e": {
+      "artifacts": {},
+      "created_at": "2026-12-16T03:07:23Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T03:07:23Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110071,
+      "job_id": "ffd543f5864978bd7e5e",
+      "last_seen_at": "2026-12-16T03:07:23Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Unable to “Copy URL to Clipboard” if a hyperlink is within a system message",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110071"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-15T22:11:05Z",
+  "updated_at": "2026-12-16T03:07:23Z",
   "version": 2
 }
