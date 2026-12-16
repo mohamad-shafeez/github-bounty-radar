@@ -19758,6 +19758,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-05T01:25:16Z"
     },
+    "74c5557644aaaffca05c": {
+      "artifacts": {},
+      "created_at": "2026-12-16T22:12:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T22:12:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T22:12:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110253,
+      "job_id": "74c5557644aaaffca05c",
+      "last_seen_at": "2026-12-16T22:12:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Banner obstructs Categories screen in workspace settings",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110253"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T22:12:11Z"
+    },
     "753daeff6744ab532bf8": {
       "artifacts": {},
       "created_at": "2026-10-06T20:11:58Z",
@@ -26940,6 +26985,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-12T20:36:27Z"
+    },
+    "9bad5576a8ea44d2f546": {
+      "artifacts": {},
+      "created_at": "2026-12-16T22:12:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-16T22:12:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-16T22:12:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110304,
+      "job_id": "9bad5576a8ea44d2f546",
+      "last_seen_at": "2026-12-16T22:12:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Android - Chat - Statement links display blank pages instead of expected content",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110304"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-16T22:12:10Z"
     },
     "9be5af6eff61cc01b44d": {
       "artifacts": {},
@@ -45009,6 +45099,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-16T19:40:29Z",
+  "updated_at": "2026-12-16T22:12:11Z",
   "version": 2
 }
