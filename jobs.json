@@ -1156,24 +1156,26 @@
       ],
       "issue_number": 108189,
       "job_id": "07036a3b057124ea8877",
-      "last_seen_at": "2026-11-27T20:52:38Z",
+      "last_seen_at": "2026-12-17T19:48:21Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 48,
-        "title": "[$175] Expense - Expense does not update automatically after receipt scan, manual refresh is required",
+        "score": 68,
+        "title": "[$250] Expense - Expense does not update automatically after receipt scan, manual refresh is required",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/108189"
       },
@@ -45439,6 +45441,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-17T18:59:04Z",
+  "updated_at": "2026-12-17T19:48:21Z",
   "version": 2
 }
