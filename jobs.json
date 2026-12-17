@@ -4583,6 +4583,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-18T01:42:02Z"
     },
+    "1b72eb84754ce19a1fff": {
+      "artifacts": {},
+      "created_at": "2026-12-17T08:37:20Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-17T08:37:20Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-17T08:37:20Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110336,
+      "job_id": "1b72eb84754ce19a1fff",
+      "last_seen_at": "2026-12-17T08:37:20Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Expense - \"Category not allowed\" not shown to restricted user after admin changes category",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110336"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-17T08:37:20Z"
+    },
     "1b850b0ee927aeccf229": {
       "artifacts": {},
       "created_at": "2026-10-09T00:22:00Z",
@@ -41249,6 +41294,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-16T03:07:23Z"
     },
+    "eb05730c2f613d006f18": {
+      "artifacts": {},
+      "created_at": "2026-12-17T08:37:20Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-17T08:37:20Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-17T08:37:20Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110329,
+      "job_id": "eb05730c2f613d006f18",
+      "last_seen_at": "2026-12-17T08:37:20Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Workflows row does not show a red dot for removed approver",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110329"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-17T08:37:20Z"
+    },
     "eb2fd30e4e1f6219bdfc": {
       "artifacts": {},
       "created_at": "2026-11-07T08:39:40Z",
@@ -45109,6 +45199,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-17T07:04:15Z",
+  "updated_at": "2026-12-17T08:37:21Z",
   "version": 2
 }
