@@ -1831,24 +1831,26 @@
       ],
       "issue_number": 108736,
       "job_id": "0bebfb2dead9d1033a9e",
-      "last_seen_at": "2026-12-03T19:41:43Z",
+      "last_seen_at": "2026-12-17T15:21:06Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 50,
-        "title": "[$175] Expense - \"Rate not valid\" error visible when member moves expense to new WS for first time",
+        "score": 62,
+        "title": "[$250] Expense - \"Rate not valid\" error visible when member moves expense to new WS for first time",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/108736"
       },
@@ -5056,24 +5058,27 @@
       ],
       "issue_number": 105153,
       "job_id": "1d3a9124627c054f1db2",
-      "last_seen_at": "2026-10-27T18:20:58Z",
+      "last_seen_at": "2026-12-17T15:21:06Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
-          "Bug"
+          "Help Wanted",
+          "Bug",
+          "retest-weekly"
         ],
-        "score": 53,
-        "title": "[$175] Web/iOS-Spend-Refresh-needed error not reappear when network requests fail",
+        "score": 68,
+        "title": "[$250] Web/iOS-Spend-Refresh-needed error not reappear when network requests fail",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/105153"
       },
@@ -7215,6 +7220,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T10:21:34Z"
+    },
+    "2bf3ee7e863f8b4f8a75": {
+      "artifacts": {},
+      "created_at": "2026-12-17T15:21:07Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110362,
+      "job_id": "2bf3ee7e863f8b4f8a75",
+      "last_seen_at": "2026-12-17T15:21:07Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Concierge-The banner “Want to be notified when Concierge responds?” isn't shown",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110362"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-17T15:21:07Z"
     },
     "2c7cff2a4fd5c6dab42a": {
       "artifacts": {},
@@ -32847,6 +32897,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-01T23:24:13Z"
     },
+    "b91cf47248303ad8c4ad": {
+      "artifacts": {},
+      "created_at": "2026-12-17T15:21:07Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110390,
+      "job_id": "b91cf47248303ad8c4ad",
+      "last_seen_at": "2026-12-17T15:21:07Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] New Expensify incorrectly displays Monthly settlements are enabled when set to Daily in Classic",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110390"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-17T15:21:07Z"
+    },
     "b9ce0343a8c3e3e33531": {
       "artifacts": {},
       "created_at": "2026-10-23T22:09:38Z",
@@ -34341,6 +34436,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-10T02:58:41Z"
+    },
+    "c0c315763cd637caad13": {
+      "artifacts": {},
+      "created_at": "2026-12-17T15:21:07Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110350,
+      "job_id": "c0c315763cd637caad13",
+      "last_seen_at": "2026-12-17T15:21:07Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Concierge- There are no legends on the horizontal bar charts",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110350"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-17T15:21:07Z"
     },
     "c0d0c055221a4c0971b0": {
       "artifacts": {},
@@ -42342,6 +42482,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T09:44:10Z"
     },
+    "f0024b68e6fd5a82c68e": {
+      "artifacts": {},
+      "created_at": "2026-12-17T15:21:07Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110384,
+      "job_id": "f0024b68e6fd5a82c68e",
+      "last_seen_at": "2026-12-17T15:21:07Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Chat message context menu is broken after doing “Mark as unread” from LHN",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110384"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-17T15:21:07Z"
+    },
     "f05efd4c0465bbf5add2": {
       "artifacts": {},
       "created_at": "2026-11-04T17:30:26Z",
@@ -44165,6 +44350,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-04T09:59:36Z"
     },
+    "f8c7d40d7618076e761a": {
+      "artifacts": {},
+      "created_at": "2026-12-17T15:21:07Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-17T15:21:07Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110386,
+      "job_id": "f8c7d40d7618076e761a",
+      "last_seen_at": "2026-12-17T15:21:07Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] No unread marker if the chat only has one message",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110386"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-17T15:21:07Z"
+    },
     "f8e5ec72d7f16fafabfd": {
       "artifacts": {},
       "created_at": "2026-12-15T07:34:50Z",
@@ -45204,6 +45434,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-17T14:11:33Z",
+  "updated_at": "2026-12-17T15:21:08Z",
   "version": 2
 }
