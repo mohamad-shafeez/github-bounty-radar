@@ -1632,6 +1632,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-28T07:14:16Z"
     },
+    "09b669a839c826bfc3e1": {
+      "artifacts": {},
+      "created_at": "2026-12-18T19:30:53Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T19:30:53Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-18T19:30:53Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110561,
+      "job_id": "09b669a839c826bfc3e1",
+      "last_seen_at": "2026-12-18T19:30:53Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 61,
+        "title": "[$175] Workspaces - Copy settings button opens blank list when there is archived workspace",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110561"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T19:30:53Z"
+    },
     "09e81f539fe544140eb0": {
       "artifacts": {},
       "created_at": "2026-11-12T20:36:28Z",
@@ -4174,6 +4219,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T15:06:18Z"
+    },
+    "174b44f55d671a649fd4": {
+      "artifacts": {},
+      "created_at": "2026-12-18T19:30:53Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T19:30:53Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-18T19:30:53Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109984,
+      "job_id": "174b44f55d671a649fd4",
+      "last_seen_at": "2026-12-18T19:30:53Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Android - Expense view scrolls to top after focusing on description field and background app",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109984"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T19:30:53Z"
     },
     "1776d1933a4f623c0e52": {
       "artifacts": {},
@@ -45923,6 +46013,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-18T18:33:06Z",
+  "updated_at": "2026-12-18T19:30:54Z",
   "version": 2
 }
