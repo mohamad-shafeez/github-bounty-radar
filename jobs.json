@@ -3770,6 +3770,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-30T03:46:38Z"
     },
+    "1597924d35fa90b85410": {
+      "artifacts": {},
+      "created_at": "2026-12-18T14:58:39Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:58:39Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-18T14:58:39Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110452,
+      "job_id": "1597924d35fa90b85410",
+      "last_seen_at": "2026-12-18T14:58:39Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 43,
+        "title": "[$175] Connections - Inconsistent display of identifier rows when there is authentication error",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110452"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T14:58:39Z"
+    },
     "15f82e884c93b2c7e375": {
       "artifacts": {},
       "created_at": "2026-10-08T20:12:00Z",
@@ -8761,6 +8806,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-10T03:34:14Z"
+    },
+    "359e1cc1f75a32ffb6f2": {
+      "artifacts": {},
+      "created_at": "2026-12-18T14:58:39Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:58:39Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-18T14:58:39Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110524,
+      "job_id": "359e1cc1f75a32ffb6f2",
+      "last_seen_at": "2026-12-18T14:58:39Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] NetSuite - Upgrading the connection to OAuth 2.0 fails with \"Record 'locationsubsidiarymap' was not found\" when the Locations feature isn't enabled",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110524"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T14:58:39Z"
     },
     "35bcd57fbfb8b9d3fc82": {
       "artifacts": {},
@@ -30883,6 +30973,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-04T09:59:37Z"
     },
+    "b5b1eb27b4df3d5556a0": {
+      "artifacts": {},
+      "created_at": "2026-12-18T14:58:39Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:58:39Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-18T14:58:39Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110047,
+      "job_id": "b5b1eb27b4df3d5556a0",
+      "last_seen_at": "2026-12-18T14:58:39Z",
+      "latest": {
+        "bounty": {
+          "amount": 75.0,
+          "currency": "$",
+          "pattern": "\"$75\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 55,
+        "title": "[$75] Connections - Add Microsoft Copilot MCP integration tile with setup help link",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110047"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T14:58:39Z"
+    },
     "b5f3a45c5d5748926313": {
       "artifacts": {},
       "created_at": "2026-12-08T03:37:00Z",
@@ -32515,6 +32649,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-20T20:19:45Z"
+    },
+    "b72062755ad49a9d23b3": {
+      "artifacts": {},
+      "created_at": "2026-12-18T14:58:39Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:58:39Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-18T14:58:39Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110514,
+      "job_id": "b72062755ad49a9d23b3",
+      "last_seen_at": "2026-12-18T14:58:39Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Pay with ABA - Sharing the generated ABA file to the Expensify app fails with an attachment error",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110514"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T14:58:39Z"
     },
     "b7384dd241a40dc92fbf": {
       "artifacts": {},
@@ -42758,24 +42937,26 @@
       ],
       "issue_number": 110384,
       "job_id": "f0024b68e6fd5a82c68e",
-      "last_seen_at": "2026-12-17T15:21:07Z",
+      "last_seen_at": "2026-12-18T14:58:39Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 55,
-        "title": "[$175] Chat message context menu is broken after doing “Mark as unread” from LHN",
+        "score": 68,
+        "title": "[$250] Chat message context menu is broken after doing “Mark as unread” from LHN",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/110384"
       },
@@ -45737,6 +45918,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-18T13:56:16Z",
+  "updated_at": "2026-12-18T14:58:39Z",
   "version": 2
 }
