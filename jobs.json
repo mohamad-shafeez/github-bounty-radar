@@ -1,5 +1,50 @@
 {
   "jobs": {
+    "0009c60a6d1fe9089ee0": {
+      "artifacts": {},
+      "created_at": "2026-12-18T02:11:54Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108871,
+      "job_id": "0009c60a6d1fe9089ee0",
+      "last_seen_at": "2026-12-18T02:11:54Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 58,
+        "title": "[$175] [Due for payment 2026-12-16] Migrate from react-native-render-html to @native-html/render",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108871"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T02:11:54Z"
+    },
     "005da7157cec61d0545e": {
       "artifacts": {},
       "created_at": "2026-10-23T10:21:00Z",
@@ -5315,6 +5360,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-20T21:58:58Z"
+    },
+    "1f637b2a496f02144291": {
+      "artifacts": {},
+      "created_at": "2026-12-18T02:11:54Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110469,
+      "job_id": "1f637b2a496f02144291",
+      "last_seen_at": "2026-12-18T02:11:54Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Spend - Skeleton loading appears when add expense while gropy by filter is active",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110469"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T02:11:54Z"
     },
     "1f7703af2e00bd59637e": {
       "artifacts": {},
@@ -20262,6 +20352,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-10T18:18:57Z"
     },
+    "76f9a1ffa871efd2850f": {
+      "artifacts": {},
+      "created_at": "2026-12-18T02:11:54Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108817,
+      "job_id": "76f9a1ffa871efd2850f",
+      "last_seen_at": "2026-12-18T02:11:54Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 58,
+        "title": "[$175] [Due for payment 2026-12-16] iPad web - Tapping a picker option while the keyboard is open closes the picker without selecting it",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108817"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T02:11:54Z"
+    },
     "76f9ce47fc26fd091b1c": {
       "artifacts": {},
       "created_at": "2026-12-01T04:56:32Z",
@@ -34181,6 +34316,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-21T21:43:56Z"
     },
+    "bf52d90a91cdf0a9cdc1": {
+      "artifacts": {},
+      "created_at": "2026-12-18T02:11:54Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110473,
+      "job_id": "bf52d90a91cdf0a9cdc1",
+      "last_seen_at": "2026-12-18T02:11:54Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Accounting - Connected and removed messages posted in different threads",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110473"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T02:11:54Z"
+    },
     "bff1a4625f8587a61b90": {
       "artifacts": {},
       "created_at": "2026-12-15T07:34:51Z",
@@ -36996,6 +37176,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T16:04:10Z"
+    },
+    "ce837ed0c97b4839ae87": {
+      "artifacts": {},
+      "created_at": "2026-12-18T02:11:53Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T02:11:53Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-18T02:11:53Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109507,
+      "job_id": "ce837ed0c97b4839ae87",
+      "last_seen_at": "2026-12-18T02:11:53Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Task",
+          "Awaiting Payment"
+        ],
+        "score": 59,
+        "title": "[$175] [Due for payment 2026-12-16] Payment issue for E/App PR#108716",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109507"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T02:11:53Z"
     },
     "cf31bd5c712eb5c3f69d": {
       "artifacts": {},
@@ -40658,7 +40884,7 @@
       ],
       "issue_number": 105204,
       "job_id": "e5bc64c802bfbcb414b3",
-      "last_seen_at": "2026-11-18T09:08:48Z",
+      "last_seen_at": "2026-12-18T02:11:53Z",
       "latest": {
         "bounty": {
           "amount": 250.0,
@@ -40668,13 +40894,14 @@
           "status": "confirmed"
         },
         "labels": [
+          "External",
           "Daily",
           "Needs Reproduction",
-          "Help Wanted",
-          "Task"
+          "Task",
+          "Awaiting Payment"
         ],
-        "score": 56,
-        "title": "[$250] Chat - Opening a room at its oldest unread message never loads newer messages, so the newest messages stay hidden while the LHN shows them",
+        "score": 62,
+        "title": "[Due for payment 2026-12-16] [$250] Chat - Opening a room at its oldest unread message never loads newer messages, so the newest messages stay hidden while the LHN shows them",
         "trigger": [
           "opportunity_label_added"
         ],
@@ -45360,6 +45587,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-16T08:32:18Z"
     },
+    "ff7e7acbcb4e590af874": {
+      "artifacts": {},
+      "created_at": "2026-12-18T02:11:54Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-18T02:11:54Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108510,
+      "job_id": "ff7e7acbcb4e590af874",
+      "last_seen_at": "2026-12-18T02:11:54Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Overdue",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Info icon appears briefly next to Subscription type on native apps after upgrading to Control",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108510"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-18T02:11:54Z"
+    },
     "ff90a025a5eb04fa421a": {
       "artifacts": {},
       "created_at": "2026-11-17T19:21:44Z",
@@ -45451,6 +45725,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-18T01:45:15Z",
+  "updated_at": "2026-12-18T02:11:54Z",
   "version": 2
 }
