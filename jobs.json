@@ -34659,24 +34659,26 @@
       ],
       "issue_number": 110350,
       "job_id": "c0c315763cd637caad13",
-      "last_seen_at": "2026-12-17T15:21:07Z",
+      "last_seen_at": "2026-12-18T08:11:04Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 48,
-        "title": "[$175] Concierge- There are no legends on the horizontal bar charts",
+        "score": 56,
+        "title": "[$250] Concierge- There are no legends on the horizontal bar charts",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/110350"
       },
@@ -45730,6 +45732,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-18T07:15:41Z",
+  "updated_at": "2026-12-18T08:11:05Z",
   "version": 2
 }
