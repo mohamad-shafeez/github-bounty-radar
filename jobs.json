@@ -2084,6 +2084,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-08T08:14:52Z"
     },
+    "0c7ce483f286e42a743c": {
+      "artifacts": {},
+      "created_at": "2026-12-19T17:43:32Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-19T17:43:32Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-19T17:43:32Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110680,
+      "job_id": "0c7ce483f286e42a743c",
+      "last_seen_at": "2026-12-19T17:43:32Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] Expenses - Reports don't refresh with actions done on other device until changing screens",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110680"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-19T17:43:32Z"
+    },
     "0ce27f570ca0c3c11b1b": {
       "artifacts": {},
       "created_at": "2026-10-07T16:37:37Z",
@@ -39082,6 +39127,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-09T10:18:06Z"
     },
+    "d6c4c2facbcaed97a2f8": {
+      "artifacts": {},
+      "created_at": "2026-12-19T17:43:32Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-19T17:43:32Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-19T17:43:32Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110675,
+      "job_id": "d6c4c2facbcaed97a2f8",
+      "last_seen_at": "2026-12-19T17:43:32Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Expense labels are missing when filter by day",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110675"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-19T17:43:32Z"
+    },
     "d6d616cd919cd180e2f3": {
       "artifacts": {},
       "created_at": "2026-10-10T08:26:32Z",
@@ -46398,6 +46488,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-19T17:18:39Z",
+  "updated_at": "2026-12-19T17:43:32Z",
   "version": 2
 }
