@@ -5266,6 +5266,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T10:21:34Z"
     },
+    "1cb075162cd54d41fd3e": {
+      "artifacts": {},
+      "created_at": "2026-12-20T02:01:36Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-20T02:01:36Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-20T02:01:36Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110694,
+      "job_id": "1cb075162cd54d41fd3e",
+      "last_seen_at": "2026-12-20T02:01:36Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Accounting- travel payable account disappears after go back online",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110694"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-20T02:01:36Z"
+    },
     "1ceab1c14f64c93b11aa": {
       "artifacts": {},
       "created_at": "2026-12-16T03:07:23Z",
@@ -11297,6 +11342,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-13T10:37:57Z"
+    },
+    "40098da84783eb104f53": {
+      "artifacts": {},
+      "created_at": "2026-12-20T02:01:36Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-20T02:01:36Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-20T02:01:36Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110693,
+      "job_id": "40098da84783eb104f53",
+      "last_seen_at": "2026-12-20T02:01:36Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Travel-Unable to save a lower spend limit per member, the error with $0 limit appears",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110693"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-20T02:01:36Z"
     },
     "4062dfd7b766c9f78a69": {
       "artifacts": {},
@@ -23577,6 +23667,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-01T23:24:13Z"
+    },
+    "877945f2093c45a7cc93": {
+      "artifacts": {},
+      "created_at": "2026-12-20T02:01:35Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-20T02:01:35Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-20T02:01:35Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110695,
+      "job_id": "877945f2093c45a7cc93",
+      "last_seen_at": "2026-12-20T02:01:35Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 61,
+        "title": "[$175] Expense arrows remains when failed scan expense is moved to new report",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110695"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-20T02:01:35Z"
     },
     "8797bbe60a64b8205328": {
       "artifacts": {},
@@ -46548,6 +46683,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-20T01:53:11Z",
+  "updated_at": "2026-12-20T02:01:36Z",
   "version": 2
 }
