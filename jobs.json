@@ -635,6 +635,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-10T03:34:15Z"
     },
+    "04c101cc5628fbe8993e": {
+      "artifacts": {},
+      "created_at": "2026-12-22T17:16:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110949,
+      "job_id": "04c101cc5628fbe8993e",
+      "last_seen_at": "2026-12-22T17:16:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Report - The next step is missing after moving a tracked expense to the workspace",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110949"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T17:16:10Z"
+    },
     "04c9ff4860e928ec2869": {
       "artifacts": {},
       "created_at": "2026-10-23T22:09:38Z",
@@ -1317,6 +1362,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-05T02:52:53Z"
+    },
+    "080365cd6d925aeb90c6": {
+      "artifacts": {},
+      "created_at": "2026-12-22T17:16:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107027,
+      "job_id": "080365cd6d925aeb90c6",
+      "last_seen_at": "2026-12-22T17:16:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 52,
+        "title": "[$175] [Due for payment 2026-12-21] perf(navigation): avoid compiling non-matching workspace route regexes",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107027"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T17:16:10Z"
     },
     "0824eb8d5e290467d5f1": {
       "artifacts": {},
@@ -16833,6 +16923,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-24T17:55:40Z"
+    },
+    "5f3686eea20a51ca840a": {
+      "artifacts": {},
+      "created_at": "2026-12-22T17:16:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110963,
+      "job_id": "5f3686eea20a51ca840a",
+      "last_seen_at": "2026-12-22T17:16:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 61,
+        "title": "[$175] iOS&Android-Troubleshoot-Switch to Old Dot not displayed in public domain accounts",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110963"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T17:16:10Z"
     },
     "5f4b207d74f2decaac16": {
       "artifacts": {},
@@ -42558,6 +42693,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-08T14:45:58Z"
     },
+    "e670083d0f9cb0394923": {
+      "artifacts": {},
+      "created_at": "2026-12-22T17:16:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110918,
+      "job_id": "e670083d0f9cb0394923",
+      "last_seen_at": "2026-12-22T17:16:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Flaky Reassure test: DomainMembersPage re-renders when an outside-domain user is renamed",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110918"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T17:16:10Z"
+    },
     "e67d68f62660442a8e0a": {
       "artifacts": {},
       "created_at": "2026-10-06T01:44:08Z",
@@ -43423,6 +43604,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-04T22:48:37Z"
+    },
+    "ec296432ea2258d50d99": {
+      "artifacts": {},
+      "created_at": "2026-12-22T17:16:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-22T17:16:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110954,
+      "job_id": "ec296432ea2258d50d99",
+      "last_seen_at": "2026-12-22T17:16:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 61,
+        "title": "[$175] On Spanish the amount field displays Cambiar (Flip) beside icon +/-",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110954"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T17:16:10Z"
     },
     "ec34cba45d5a99f07083": {
       "artifacts": {},
@@ -47330,6 +47556,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-22T16:02:01Z",
+  "updated_at": "2026-12-22T17:16:10Z",
   "version": 2
 }
