@@ -15728,12 +15728,12 @@
       ],
       "issue_number": 107578,
       "job_id": "57d6287fdad10394c98c",
-      "last_seen_at": "2026-11-26T20:28:18Z",
+      "last_seen_at": "2026-12-22T22:02:38Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 525.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$525\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
@@ -15741,12 +15741,13 @@
           "External",
           "Daily",
           "NewFeature",
+          "Awaiting Payment",
           "Melvin Triage"
         ],
-        "score": 48,
-        "title": "[$175] Import QuickBooks Online bank rules as merchant rules",
+        "score": 73,
+        "title": "[Due for payment 2026-12-23] [$525] Import QuickBooks Online bank rules as merchant rules",
         "trigger": [
-          "opportunity_label_added"
+          "bounty_increased"
         ],
         "url": "https://github.com/Expensify/App/issues/107578"
       },
@@ -16251,6 +16252,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-04T09:59:37Z"
+    },
+    "5b995aa42a808592c28d": {
+      "artifacts": {},
+      "created_at": "2026-12-22T22:02:39Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T22:02:39Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-22T22:02:39Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110980,
+      "job_id": "5b995aa42a808592c28d",
+      "last_seen_at": "2026-12-22T22:02:39Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Home - \"Configure approval workflow\" task in Getting started isn't checked off",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110980"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T22:02:39Z"
     },
     "5ba2f7931c6fb870a006": {
       "artifacts": {},
@@ -30364,6 +30410,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-01T04:56:33Z"
     },
+    "a848752e170bd4e65fd5": {
+      "artifacts": {},
+      "created_at": "2026-12-22T22:02:39Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T22:02:39Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-22T22:02:39Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110974,
+      "job_id": "a848752e170bd4e65fd5",
+      "last_seen_at": "2026-12-22T22:02:39Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Expense-Vendor not valid error is not shown in offline",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110974"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T22:02:39Z"
+    },
     "a86d31ec7d7b7498a33d": {
       "artifacts": {},
       "created_at": "2026-12-12T02:42:47Z",
@@ -35873,6 +35964,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-18T02:11:54Z"
+    },
+    "bfe8d4bcf31ddc782efe": {
+      "artifacts": {},
+      "created_at": "2026-12-22T22:02:39Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T22:02:39Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-22T22:02:39Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110987,
+      "job_id": "bfe8d4bcf31ddc782efe",
+      "last_seen_at": "2026-12-22T22:02:39Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] CDA-Collect bank account details cannot be enabled when Simulate failing network is on",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110987"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T22:02:39Z"
     },
     "bff1a4625f8587a61b90": {
       "artifacts": {},
@@ -41879,6 +42015,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-26T11:31:05Z"
     },
+    "e2e44de3d5992e8b5bbd": {
+      "artifacts": {},
+      "created_at": "2026-12-22T22:02:39Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T22:02:39Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-22T22:02:39Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110985,
+      "job_id": "e2e44de3d5992e8b5bbd",
+      "last_seen_at": "2026-12-22T22:02:39Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] iOS-Filter-Extra blank line appears before text wraps in Description",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110985"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T22:02:39Z"
+    },
     "e3255d10044e01ad815b": {
       "artifacts": {},
       "created_at": "2026-10-22T15:23:37Z",
@@ -47561,6 +47743,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-22T21:22:18Z",
+  "updated_at": "2026-12-22T22:02:39Z",
   "version": 2
 }
