@@ -25302,6 +25302,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-23T15:12:36Z"
     },
+    "8e8f9e68539bcbd37a59": {
+      "artifacts": {},
+      "created_at": "2026-12-22T02:56:32Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-22T02:56:32Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-22T02:56:32Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110007,
+      "job_id": "8e8f9e68539bcbd37a59",
+      "last_seen_at": "2026-12-22T02:56:32Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] [Exploratory] Home - \"Set up spend rules\" is checked off with default rule.",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110007"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-22T02:56:32Z"
+    },
     "8f47861bcc734770cc42": {
       "artifacts": {},
       "created_at": "2026-12-09T12:35:44Z",
@@ -47275,6 +47320,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-22T01:57:57Z",
+  "updated_at": "2026-12-22T02:56:33Z",
   "version": 2
 }
