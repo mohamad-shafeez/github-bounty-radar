@@ -409,6 +409,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-26T18:53:52Z"
     },
+    "02e45220984a197d77b5": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110430,
+      "job_id": "02e45220984a197d77b5",
+      "last_seen_at": "2026-12-23T15:59:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 71,
+        "title": "[$175] [Sentry APP-4QK] Recording-worker load failures are reported as App errors",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110430"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:44Z"
+    },
     "037db5b8775033bb265f": {
       "artifacts": {},
       "created_at": "2026-11-19T22:52:39Z",
@@ -4085,6 +4130,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-08T20:12:00Z"
     },
+    "1632e5518892c9ab2557": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:47Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:47Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:47Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111044,
+      "job_id": "1632e5518892c9ab2557",
+      "last_seen_at": "2026-12-23T15:59:47Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 43,
+        "title": "[$175] Chat - Flagged attachment reveal resets after scrolling and hiding in viewer does not sync to chat",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111044"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:47Z"
+    },
     "16641b6eaeee98bac188": {
       "artifacts": {},
       "created_at": "2026-12-01T23:24:13Z",
@@ -4490,6 +4580,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-14T15:25:41Z"
+    },
+    "177ebadfd3f7f341a37e": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110431,
+      "job_id": "177ebadfd3f7f341a37e",
+      "last_seen_at": "2026-12-23T15:59:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Sentry APP-7AR] Android view insertion remains fatal after mounting fixes",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110431"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:45Z"
     },
     "17a0fb07c57e15ce51ae": {
       "artifacts": {},
@@ -5538,6 +5673,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-27T18:20:58Z"
+    },
+    "1d9ccbfdd209224fac99": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110541,
+      "job_id": "1d9ccbfdd209224fac99",
+      "last_seen_at": "2026-12-23T15:59:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 65,
+        "title": "[$175] [Sentry APP-K9Q] Unavailable Apple sign-in SDK reaches the root error boundary",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110541"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:44Z"
     },
     "1dc5f3a816cad98ca4b5": {
       "artifacts": {},
@@ -8578,6 +8758,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-12T22:53:18Z"
+    },
+    "31b093d5e93e7427c323": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:46Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:46Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:46Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110219,
+      "job_id": "31b093d5e93e7427c323",
+      "last_seen_at": "2026-12-23T15:59:46Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Sentry APP-PSB] Expense moves fail with an application-level rejection",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110219"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:46Z"
     },
     "31c7640d65101950de0c": {
       "artifacts": {},
@@ -16926,6 +17151,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-09T12:35:45Z"
     },
+    "5ef0ebc027dbaf3701fe": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:47Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:47Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:47Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 92950,
+      "job_id": "5ef0ebc027dbaf3701fe",
+      "last_seen_at": "2026-12-23T15:59:47Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "NewFeature",
+          "Awaiting Payment"
+        ],
+        "score": 52,
+        "title": "[$175] [Due for payment 2026-12-18] [Tracking] Merge Reports",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/92950"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:47Z"
+    },
     "5f2cd9ebee67389a3716": {
       "artifacts": {},
       "created_at": "2026-11-24T17:55:40Z",
@@ -17474,6 +17745,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T23:48:05Z"
+    },
+    "60f512a500d28c2b157b": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110060,
+      "job_id": "60f512a500d28c2b157b",
+      "last_seen_at": "2026-12-23T15:59:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 71,
+        "title": "[$175] [Sentry APP-DQ2] Web list layout errors replace the App with an error page",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110060"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:44Z"
     },
     "611bd8e4d4d82ab801bf": {
       "artifacts": {},
@@ -21662,6 +21978,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-26T20:28:18Z"
     },
+    "78dee8971e3de099fab8": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110062,
+      "job_id": "78dee8971e3de099fab8",
+      "last_seen_at": "2026-12-23T15:59:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 67,
+        "title": "[$175] [Sentry APP-NQW] iOS card page fails while reading navigation parameters",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110062"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:44Z"
+    },
     "79af690765b071a6ac6a": {
       "artifacts": {},
       "created_at": "2026-11-23T22:32:04Z",
@@ -22345,6 +22706,50 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-29T15:38:48Z"
+    },
+    "7f1ff0b37cf80a15f93b": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111074,
+      "job_id": "7f1ff0b37cf80a15f93b",
+      "last_seen_at": "2026-12-23T15:59:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 300.0,
+          "currency": "$",
+          "pattern": "\"$300\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 65,
+        "title": "[$300] Fix lost offline edits and add safeguards against direct Onyx mutations",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111074"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:45Z"
     },
     "7f505e684385d294bd3f": {
       "artifacts": {},
@@ -28988,6 +29393,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-10T03:34:15Z"
     },
+    "9d3deb0a0acd08534a3c": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110061,
+      "job_id": "9d3deb0a0acd08534a3c",
+      "last_seen_at": "2026-12-23T15:59:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 63,
+        "title": "[$175] [Sentry APP-DVK] DOM child-removal failures reach the web error page",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110061"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:45Z"
+    },
     "9d5aff6bff61ddb84bb9": {
       "artifacts": {},
       "created_at": "2026-10-13T10:37:56Z",
@@ -30954,6 +31404,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-05T17:48:41Z"
+    },
+    "ac4979de3395468d17a4": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:46Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:46Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:46Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111057,
+      "job_id": "ac4979de3395468d17a4",
+      "last_seen_at": "2026-12-23T15:59:46Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 57,
+        "title": "[$175] Web - Attachments - Adding HEIC photos in Safari on Mac blocks the app with a loader for several seconds",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111057"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:46Z"
     },
     "ac9e5ab99a1944c51d51": {
       "artifacts": {},
@@ -39255,6 +39751,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-05T21:15:23Z"
     },
+    "d086401f0a63735d3049": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:47Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:47Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:47Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111041,
+      "job_id": "d086401f0a63735d3049",
+      "last_seen_at": "2026-12-23T15:59:47Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 50,
+        "title": "[$175] Android - Filter sheet controls become obscured when the keyboard opens",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111041"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:47Z"
+    },
     "d0d60584bb40a86ae9e4": {
       "artifacts": {},
       "created_at": "2026-10-09T00:22:00Z",
@@ -39389,6 +39930,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-26T02:45:28Z"
+    },
+    "d12c74cd05d98c88c875": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110543,
+      "job_id": "d12c74cd05d98c88c875",
+      "last_seen_at": "2026-12-23T15:59:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Sentry APP-QEH] iOS reports fatal layout-thread exceptions on a new build",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110543"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:45Z"
     },
     "d1492375eec9854b0f56": {
       "artifacts": {},
@@ -39845,6 +40431,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-12T17:21:49Z"
+    },
+    "d2fa786400cb6eee6a22": {
+      "artifacts": {},
+      "created_at": "2026-12-23T15:59:46Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:59:46Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T15:59:46Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110220,
+      "job_id": "d2fa786400cb6eee6a22",
+      "last_seen_at": "2026-12-23T15:59:46Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] [Sentry APP-PHR] Payment-method list rendering fails on an incomplete bank field",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110220"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T15:59:46Z"
     },
     "d34cbc5a422ab01930e6": {
       "artifacts": {},
@@ -47894,6 +48525,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-23T15:11:40Z",
+  "updated_at": "2026-12-23T15:59:47Z",
   "version": 2
 }
