@@ -19254,6 +19254,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-13T17:47:13Z"
     },
+    "6c045344b30e843fa4db": {
+      "artifacts": {},
+      "created_at": "2026-12-23T08:41:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T08:41:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T08:41:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109068,
+      "job_id": "6c045344b30e843fa4db",
+      "last_seen_at": "2026-12-23T08:41:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 53,
+        "title": "[$175] [Due for payment 2026-12-23] CSV import - Impossible dates are silently rolled over to valid dates",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109068"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T08:41:50Z"
+    },
     "6c7499603380b30962c0": {
       "artifacts": {},
       "created_at": "2026-10-22T19:18:06Z",
@@ -30318,6 +30363,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-08T20:12:00Z"
+    },
+    "a7cccd2ad0217b5c040f": {
+      "artifacts": {},
+      "created_at": "2026-12-23T08:41:51Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-23T08:41:51Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-23T08:41:51Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109003,
+      "job_id": "a7cccd2ad0217b5c040f",
+      "last_seen_at": "2026-12-23T08:41:51Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment"
+        ],
+        "score": 53,
+        "title": "[$175] [Due for payment 2026-12-23] CSV import preview drops populated final column when its header is blank",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109003"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-23T08:41:51Z"
     },
     "a7edb5323de09bce7194": {
       "artifacts": {},
@@ -47799,6 +47889,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-23T07:40:33Z",
+  "updated_at": "2026-12-23T08:41:51Z",
   "version": 2
 }
