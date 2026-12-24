@@ -6759,6 +6759,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-24T07:31:50Z"
     },
+    "22134ba00f287ca96352": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111157,
+      "job_id": "22134ba00f287ca96352",
+      "last_seen_at": "2026-12-24T15:02:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 43,
+        "title": "[$175] Discarded changes reappear when the Edit workflow URL is opened directly",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111157"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:44Z"
+    },
     "2227cb1e3406757ce331": {
       "artifacts": {},
       "created_at": "2026-12-16T03:07:23Z",
@@ -7899,6 +7945,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T17:21:18Z"
+    },
+    "288304861f9b8b8e1d97": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109980,
+      "job_id": "288304861f9b8b8e1d97",
+      "last_seen_at": "2026-12-24T15:02:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement"
+        ],
+        "score": 43,
+        "title": "[$175] [Due for payment 2026-12-29] Receipt viewer leaks a copy of the receipt in memory on every open on web",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109980"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:45Z"
     },
     "2887266e89e878452820": {
       "artifacts": {},
@@ -13469,6 +13561,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-04T17:30:26Z"
     },
+    "47ea61277de1e8a609f9": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:46Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:46Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:46Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107524,
+      "job_id": "47ea61277de1e8a609f9",
+      "last_seen_at": "2026-12-24T15:02:46Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue"
+        ],
+        "score": 43,
+        "title": "[$175] [Due for payment 2026-12-26] Migrate reportAttributes to useOnyxState",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107524"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:46Z"
+    },
     "481c384f9b142f46c7de": {
       "artifacts": {},
       "created_at": "2026-12-10T03:34:15Z",
@@ -16929,6 +17066,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-29T15:38:48Z"
+    },
+    "59062c8d0ac8925381e4": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:46Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:46Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:46Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110648,
+      "job_id": "59062c8d0ac8925381e4",
+      "last_seen_at": "2026-12-24T15:02:46Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 43,
+        "title": "[$175] [Due for payment 2026-12-29] Android & iOS - Expense - Merge reports modal shows blank space above the image",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110648"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:46Z"
     },
     "59089fd2286270e3deb8": {
       "artifacts": {},
@@ -23559,6 +23742,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-21T08:44:03Z"
+    },
+    "7de550e550490fa65d93": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110915,
+      "job_id": "7de550e550490fa65d93",
+      "last_seen_at": "2026-12-24T15:02:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 54,
+        "title": "[Due for payment 2026-12-30] [$175] Spend - Formula type report field is missing in the list of columns",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110915"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:44Z"
     },
     "7de7444491264e4366b7": {
       "artifacts": {},
@@ -42353,6 +42582,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-02T18:20:45Z"
     },
+    "d53b0cfc1ab7d7724ce3": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109766,
+      "job_id": "d53b0cfc1ab7d7724ce3",
+      "last_seen_at": "2026-12-24T15:02:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 43,
+        "title": "[$175] [Due for payment 2026-12-26] [CDA] Use only the default workspace flag when adding a personal bank account",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109766"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:45Z"
+    },
     "d58f804d15277c92d797": {
       "artifacts": {},
       "created_at": "2026-12-24T07:31:50Z",
@@ -45987,6 +46260,58 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-19T21:35:39Z"
     },
+    "e9bebd34c04b3442bf26": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "bounty_added",
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 66419,
+      "job_id": "e9bebd34c04b3442bf26",
+      "last_seen_at": "2026-12-24T15:02:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Not a priority",
+          "Bug",
+          "Skip Payment"
+        ],
+        "score": 43,
+        "title": "[$175] [Partial Payment x 2] Remove `Onyx.connect()` for the key: `ONYXKEYS.COLLECTION.REPORT_ACTIONS` in `src/libs/ReportUtils.ts`",
+        "trigger": [
+          "bounty_added",
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/66419"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:45Z"
+    },
     "ea4f375507d7fd81198d": {
       "artifacts": {},
       "created_at": "2026-12-12T02:42:47Z",
@@ -47074,6 +47399,56 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-05T13:08:36Z"
+    },
+    "ef9713683adbdaa82c4f": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 66386,
+      "job_id": "ef9713683adbdaa82c4f",
+      "last_seen_at": "2026-12-24T15:02:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Overdue",
+          "Not a priority",
+          "Bug",
+          "Skip Payment"
+        ],
+        "score": 43,
+        "title": "[$175] Remove `Onyx.connect()` for the key: `ONYXKEYS.COLLECTION.REPORT` in `src/libs/Parser.ts`",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/66386"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:45Z"
     },
     "ef972ab9251b14a09c09": {
       "artifacts": {},
@@ -48710,6 +49085,56 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T15:06:18Z"
+    },
+    "f680cdc98c2cabfba50b": {
+      "artifacts": {},
+      "created_at": "2026-12-24T15:02:45Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "bounty_added",
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T15:02:45Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 64241,
+      "job_id": "f680cdc98c2cabfba50b",
+      "last_seen_at": "2026-12-24T15:02:45Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Planning",
+          "Awaiting Payment",
+          "Skip Payment"
+        ],
+        "score": 43,
+        "title": "[$175] [Partial Payment]TRACKING: Migrate codebase to Edge-to-Edge Bottom SafeArea Handling",
+        "trigger": [
+          "bounty_added",
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/64241"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T15:02:45Z"
     },
     "f6b72cd95c6051adf459": {
       "artifacts": {},
@@ -50574,6 +50999,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-24T14:26:20Z",
+  "updated_at": "2026-12-24T15:02:46Z",
   "version": 2
 }
