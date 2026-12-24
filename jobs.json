@@ -7396,6 +7396,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-30T00:15:05Z"
     },
+    "263e438e963c447b2aae": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:12Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109981,
+      "job_id": "263e438e963c447b2aae",
+      "last_seen_at": "2026-12-24T01:23:12Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Improvement",
+          "Overdue"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-29] Insights charts leak Skia paragraphs on web",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109981"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:12Z"
+    },
     "266a64fe8cd57c72c84c": {
       "artifacts": {},
       "created_at": "2026-11-14T09:07:22Z",
@@ -7896,6 +7943,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-16T03:07:23Z"
+    },
+    "2990b0d25ef1ff06d03d": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:12Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107526,
+      "job_id": "2990b0d25ef1ff06d03d",
+      "last_seen_at": "2026-12-24T01:23:12Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Migrate personalAndWorkspaceCardList to useOnyxState",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107526"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:12Z"
     },
     "2999c9952adb60240bf4": {
       "artifacts": {},
@@ -9253,6 +9345,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T09:44:10Z"
+    },
+    "3308ee56cf79753207e0": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:12Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109954,
+      "job_id": "3308ee56cf79753207e0",
+      "last_seen_at": "2026-12-24T01:23:12Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-29] Spend - Report picker freezes when moving multiple expenses in large workspaces",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109954"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:12Z"
     },
     "33734f56bef7c430e2eb": {
       "artifacts": {},
@@ -20701,6 +20838,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-19T06:26:04Z"
     },
+    "6f1f98920e814bd70996": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:13Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:13Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:13Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107528,
+      "job_id": "6f1f98920e814bd70996",
+      "last_seen_at": "2026-12-24T01:23:13Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Overdue"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-29] Migrate loginToAccountIDMap to useOnyxState",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107528"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:13Z"
+    },
     "6f8f92a26de707a43201": {
       "artifacts": {},
       "created_at": "2026-10-29T20:34:39Z",
@@ -21747,6 +21929,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-16T22:12:11Z"
+    },
+    "7519c3ab8eaeeeab42ed": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "bounty_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 99927,
+      "job_id": "7519c3ab8eaeeeab42ed",
+      "last_seen_at": "2026-12-24T01:23:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Awaiting Payment",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-23] If we skip step: \"Open the Concierge\" before make changes in Workspace setting, task is not marked as done.",
+        "trigger": [
+          "bounty_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/99927"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:10Z"
     },
     "753daeff6744ab532bf8": {
       "artifacts": {},
@@ -23383,6 +23611,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-09T12:35:44Z"
     },
+    "7f879a6ec359ac4a5edb": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:12Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107527,
+      "job_id": "7f879a6ec359ac4a5edb",
+      "last_seen_at": "2026-12-24T01:23:12Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Migrate visibleReportActions to useOnyxState",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107527"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:12Z"
+    },
     "7f91a11276a78b6e0302": {
       "artifacts": {},
       "created_at": "2026-10-07T16:37:37Z",
@@ -24152,6 +24425,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-15T10:02:51Z"
     },
+    "840274ee53eca3c70f74": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107534,
+      "job_id": "840274ee53eca3c70f74",
+      "last_seen_at": "2026-12-24T01:23:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Migrate spendDataSignature to useOnyxState",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107534"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:11Z"
+    },
     "8413e2e2e360781c956b": {
       "artifacts": {},
       "created_at": "2026-11-09T20:49:50Z",
@@ -24286,6 +24604,50 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-07T16:37:36Z"
+    },
+    "845e7ae728ddfba83fcc": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:13Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:13Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:13Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107535,
+      "job_id": "845e7ae728ddfba83fcc",
+      "last_seen_at": "2026-12-24T01:23:13Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2026-12-29] Migrate reportTransactionsAndViolations to useOnyxState",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107535"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:13Z"
     },
     "848a697b6bafb65d2b23": {
       "artifacts": {},
@@ -25334,6 +25696,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-03T19:41:44Z"
+    },
+    "890de3042aaf67735d16": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:12Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:12Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107530,
+      "job_id": "890de3042aaf67735d16",
+      "last_seen_at": "2026-12-24T01:23:12Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Migrate oneOnOneChatReportIDs to useOnyxState",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107530"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:12Z"
     },
     "89188ea6f91babb713a3": {
       "artifacts": {},
@@ -30118,6 +30525,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-11T09:28:22Z"
+    },
+    "9dff919dddfe351d4fdf": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110812,
+      "job_id": "9dff919dddfe351d4fdf",
+      "last_seen_at": "2026-12-24T01:23:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Split report attributes into per-part caches and hooks",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110812"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:11Z"
     },
     "9e3c3b510882e64902a4": {
       "artifacts": {},
@@ -38705,6 +39157,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-11T09:28:24Z"
     },
+    "c81a40baf0e785030cac": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 107529,
+      "job_id": "c81a40baf0e785030cac",
+      "last_seen_at": "2026-12-24T01:23:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Migrate sortedReportActions to useOnyxState",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/107529"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:11Z"
+    },
     "c837f250671b33ef4ef3": {
       "artifacts": {},
       "created_at": "2026-10-14T22:33:19Z",
@@ -42572,6 +43069,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T10:21:34Z"
     },
+    "dbb6ae3b49cfec0d9748": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110836,
+      "job_id": "dbb6ae3b49cfec0d9748",
+      "last_seen_at": "2026-12-24T01:23:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 50,
+        "title": "[$175] Show previously loaded receipts and attachments immediately on web",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110836"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:10Z"
+    },
     "dc186ff42840a9552d10": {
       "artifacts": {},
       "created_at": "2026-10-19T21:35:39Z",
@@ -43024,6 +43565,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-03T17:21:19Z"
+    },
+    "df0aaef8723da0974cf9": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 98994,
+      "job_id": "df0aaef8723da0974cf9",
+      "last_seen_at": "2026-12-24T01:23:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Skip Payment"
+        ],
+        "score": 48,
+        "title": "[$175] Investigate perf gains of LegendList",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/98994"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:11Z"
     },
     "df269214e473b28185ab": {
       "artifacts": {},
@@ -45347,6 +45933,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T01:44:07Z"
     },
+    "ec8ccd20c4569b833e9f": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 109956,
+      "job_id": "ec8ccd20c4569b833e9f",
+      "last_seen_at": "2026-12-24T01:23:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Category toggles freeze the app in workspaces with large tag lists",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/109956"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:11Z"
+    },
     "ed68ff68f289a827b55f": {
       "artifacts": {},
       "created_at": "2026-11-24T06:18:56Z",
@@ -46935,6 +47566,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-24T17:55:40Z"
+    },
+    "f46acdaa0997ab41ef4a": {
+      "artifacts": {},
+      "created_at": "2026-12-24T01:23:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-24T01:23:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110420,
+      "job_id": "f46acdaa0997ab41ef4a",
+      "last_seen_at": "2026-12-24T01:23:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Insights: Uploaded avatars appear as gray circles in Top spenders PNG exports",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110420"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T01:23:11Z"
     },
     "f480e62335269d65193b": {
       "artifacts": {},
@@ -49208,6 +49884,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-24T00:46:37Z",
+  "updated_at": "2026-12-24T01:23:13Z",
   "version": 2
 }
