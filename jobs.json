@@ -999,6 +999,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-23T21:07:43Z"
     },
+    "058b5acddb7a19da7a62": {
+      "artifacts": {},
+      "created_at": "2026-12-24T20:33:10Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-24T20:33:10Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-24T20:33:10Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111222,
+      "job_id": "058b5acddb7a19da7a62",
+      "last_seen_at": "2026-12-24T20:33:10Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Account - Blank flash while opening the required 2FA success screen",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111222"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-24T20:33:10Z"
+    },
     "058c1fa416b4c9c2c6bf": {
       "artifacts": {},
       "created_at": "2026-10-14T15:25:41Z",
@@ -51004,6 +51049,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-24T20:06:10Z",
+  "updated_at": "2026-12-24T20:33:10Z",
   "version": 2
 }
