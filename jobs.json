@@ -3038,6 +3038,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-01T04:56:34Z"
     },
+    "0f8e9a06cfca6bafc9eb": {
+      "artifacts": {},
+      "created_at": "2026-12-25T23:45:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-25T23:45:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-25T23:45:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111263,
+      "job_id": "0f8e9a06cfca6bafc9eb",
+      "last_seen_at": "2026-12-25T23:45:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] 111107 - Marketing window not appears after sign up and page refresh",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111263"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-25T23:45:11Z"
+    },
     "101f64a26c5c43de8cda": {
       "artifacts": {},
       "created_at": "2026-11-05T22:55:58Z",
@@ -17605,6 +17650,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-13T21:58:39Z"
+    },
+    "5c27aa9a8597d3fc121d": {
+      "artifacts": {},
+      "created_at": "2026-12-25T23:45:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-25T23:45:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-25T23:45:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111262,
+      "job_id": "5c27aa9a8597d3fc121d",
+      "last_seen_at": "2026-12-25T23:45:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Internal",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Android-Wallet-Verify your identity is shown again after completing verification",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111262"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-25T23:45:11Z"
     },
     "5cdacf6c10945bf07e13": {
       "artifacts": {},
@@ -32441,6 +32532,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-08T20:12:00Z"
+    },
+    "a795996179d814389dc2": {
+      "artifacts": {},
+      "created_at": "2026-12-25T23:45:11Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-25T23:45:11Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-25T23:45:11Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111143,
+      "job_id": "a795996179d814389dc2",
+      "last_seen_at": "2026-12-25T23:45:11Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Android - Scroll position doesn't always go to top after changing from Expenses to Reports",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111143"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-25T23:45:11Z"
     },
     "a7cccd2ad0217b5c040f": {
       "artifacts": {},
@@ -51119,6 +51256,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-25T23:20:44Z",
+  "updated_at": "2026-12-25T23:45:11Z",
   "version": 2
 }
