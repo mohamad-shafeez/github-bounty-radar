@@ -3602,24 +3602,26 @@
       ],
       "issue_number": 110658,
       "job_id": "126d3cfd369a84f971f1",
-      "last_seen_at": "2026-12-19T07:19:27Z",
+      "last_seen_at": "2026-12-26T23:44:59Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 61,
-        "title": "[$175] Android & iOS - Report - Creating an expense from a report creates duplicates",
+        "score": 56,
+        "title": "[$250] Android & iOS - Report - Creating an expense from a report creates duplicates",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/110658"
       },
@@ -51281,6 +51283,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-26T23:06:47Z",
+  "updated_at": "2026-12-26T23:44:59Z",
   "version": 2
 }
