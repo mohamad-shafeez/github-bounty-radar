@@ -44850,6 +44850,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-19T17:18:49Z"
     },
+    "e096a0b65dca5bcdcd34": {
+      "artifacts": {},
+      "created_at": "2026-12-28T17:40:28Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-28T17:40:28Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-28T17:40:28Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 106227,
+      "job_id": "e096a0b65dca5bcdcd34",
+      "last_seen_at": "2026-12-28T17:40:28Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[Due for payment 2027-01-04] [$175] [Exploratory] Rotating phone from Landscape to Portrait clears list of user suggestions in compose box",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/106227"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-28T17:40:28Z"
+    },
     "e09dbe150661a49dc4c1": {
       "artifacts": {},
       "created_at": "2026-12-24T07:31:50Z",
@@ -49267,6 +49312,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-20T00:36:58Z"
     },
+    "f5dbcfedd9dd5e8e8a1e": {
+      "artifacts": {},
+      "created_at": "2026-12-28T17:40:28Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-28T17:40:28Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-28T17:40:28Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111344,
+      "job_id": "f5dbcfedd9dd5e8e8a1e",
+      "last_seen_at": "2026-12-28T17:40:28Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Per diem - Destination list loads infinitely after changing report to None & open destination",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111344"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-28T17:40:28Z"
+    },
     "f5ed33e263f404fac3cc": {
       "artifacts": {},
       "created_at": "2026-11-05T17:48:41Z",
@@ -51318,6 +51409,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-28T17:07:38Z",
+  "updated_at": "2026-12-28T17:40:28Z",
   "version": 2
 }
