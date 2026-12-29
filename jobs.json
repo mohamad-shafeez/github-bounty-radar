@@ -11381,6 +11381,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-12T20:36:26Z"
     },
+    "3a2ddfacbb3c35b32693": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111059,
+      "job_id": "3a2ddfacbb3c35b32693",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 53,
+        "title": "[$175] Keep the Inbox chat list when Expensify starts in another tab",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111059"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
+    },
     "3a378894c70552fd5236": {
       "artifacts": {},
       "created_at": "2026-10-05T21:15:26Z",
@@ -15923,6 +15969,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-14T19:32:47Z"
     },
+    "510b41b4c979c44438a6": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111489,
+      "job_id": "510b41b4c979c44438a6",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Weekly",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] P2P distance expense shows the viewer's default rate instead of the expense's rate",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111489"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
+    },
     "5168a54f1d1036aeaa58": {
       "artifacts": {},
       "created_at": "2026-10-20T14:57:52Z",
@@ -19792,6 +19884,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T15:23:37Z"
     },
+    "6724dfd8327331b9ae02": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111264,
+      "job_id": "6724dfd8327331b9ae02",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Not a priority",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Exploratory] iOS - Chat - The compose box is hidden after unlocking the device",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111264"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
+    },
     "67337377a702ce5f459b": {
       "artifacts": {},
       "created_at": "2026-12-08T14:52:03Z",
@@ -20384,6 +20522,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-19T17:18:51Z"
     },
+    "6a2c2d3a5d7db7213b3e": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110988,
+      "job_id": "6a2c2d3a5d7db7213b3e",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Not a priority",
+          "Bug"
+        ],
+        "score": 61,
+        "title": "[$175] [Exploratory] Accounting - Report doesn't appear in \"Awaiting export\" tab until opened after sign in",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110988"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
+    },
     "6a2fa9f528e3a05fdfa4": {
       "artifacts": {},
       "created_at": "2026-11-24T17:55:40Z",
@@ -20474,6 +20658,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-05T13:08:36Z"
+    },
+    "6a57bbf7588468ef71a1": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111268,
+      "job_id": "6a57bbf7588468ef71a1",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Modal rewrite: Step 1 — Clear the ground",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111268"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
     },
     "6a5c056aca016f98dae7": {
       "artifacts": {},
@@ -28019,6 +28248,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-10T03:34:17Z"
     },
+    "90cccdadc126369b2901": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108977,
+      "job_id": "90cccdadc126369b2901",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 53,
+        "title": "[$175] Agent-rule search: offer custom creation when no results match",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108977"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
+    },
     "90f93c33ef2ffe1d657c": {
       "artifacts": {},
       "created_at": "2026-12-15T07:34:50Z",
@@ -30516,6 +30791,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T23:48:04Z"
     },
+    "9ac2caf6eede4efbad05": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110549,
+      "job_id": "9ac2caf6eede4efbad05",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] [Due for payment 2027-01-04] iPhone Duo - mweb Safari - Lottie animation does not render after rotating to portrait",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110549"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
+    },
     "9ad9f7e701bf590e38cc": {
       "artifacts": {},
       "created_at": "2026-12-09T12:35:45Z",
@@ -32443,6 +32764,54 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-01T20:37:48Z"
+    },
+    "a575dfd168b2e07d273e": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111488,
+      "job_id": "a575dfd168b2e07d273e",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Engineering",
+          "Daily",
+          "Help Wanted",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] iOS-Bill Pay- Swipe back the keypad overlaps the Discard modal",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111488"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
     },
     "a5a10b392883acb5633d": {
       "artifacts": {},
@@ -39862,6 +40231,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T15:23:37Z"
     },
+    "c3d02a668981c771c887": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 110875,
+      "job_id": "c3d02a668981c771c887",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 53,
+        "title": "[$175] Expenses: Show receipt hover previews sooner",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/110875"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
+    },
     "c441a830748913f548fe": {
       "artifacts": {},
       "created_at": "2026-11-09T20:49:51Z",
@@ -40248,7 +40662,7 @@
       ],
       "issue_number": 111420,
       "job_id": "c5fdc5fe5aa573d82589",
-      "last_seen_at": "2026-12-29T08:22:51Z",
+      "last_seen_at": "2026-12-29T16:38:50Z",
       "latest": {
         "bounty": {
           "amount": 100.0,
@@ -40257,11 +40671,15 @@
           "source": "title",
           "status": "confirmed"
         },
-        "labels": [],
-        "score": 44,
-        "title": "[$100] Workspace members — Speed up approver validation during CSV imports",
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$100] [perf] Workspace members — Speed up approver validation during CSV imports",
         "trigger": [
-          "new_issue"
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/111420"
       },
@@ -40769,6 +41187,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-19T22:52:39Z"
     },
+    "c8c035f8fa88fe398086": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111331,
+      "job_id": "c8c035f8fa88fe398086",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 45,
+        "title": "[$175] Workspace chat - Adding expense inside report creates a new report",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111331"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
+    },
     "c9110f3d236cc61c131a": {
       "artifacts": {},
       "created_at": "2026-11-03T22:23:23Z",
@@ -40950,6 +41413,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-09T13:29:16Z"
+    },
+    "cafc1526d32a02a66cb4": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111498,
+      "job_id": "cafc1526d32a02a66cb4",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 71,
+        "title": "[$175] Onyx save failures can skip persistence retries and discard held updates",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111498"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
     },
     "cb13b83ac40e1c8e16b5": {
       "artifacts": {},
@@ -44904,6 +45412,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-17T10:38:00Z"
+    },
+    "dea35a0620f73d7e05df": {
+      "artifacts": {},
+      "created_at": "2026-12-29T16:38:50Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-29T16:38:50Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111090,
+      "job_id": "dea35a0620f73d7e05df",
+      "last_seen_at": "2026-12-29T16:38:50Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily"
+        ],
+        "score": 53,
+        "title": "[$175] Web – Avoid unused PNG encoding when rotating or cropping photos",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111090"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T16:38:50Z"
     },
     "deb6747ed2a0fe1ab350": {
       "artifacts": {},
@@ -51826,6 +52379,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-29T16:24:24Z",
+  "updated_at": "2026-12-29T16:38:50Z",
   "version": 2
 }
