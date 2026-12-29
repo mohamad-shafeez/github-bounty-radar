@@ -5126,6 +5126,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-10T18:50:20Z"
     },
+    "19ecb649f126fbb0e847": {
+      "artifacts": {},
+      "created_at": "2026-12-29T01:15:52Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111398,
+      "job_id": "19ecb649f126fbb0e847",
+      "last_seen_at": "2026-12-29T01:15:52Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Native - Debug indicator banner appears below bottom navigation with unexpected spacing",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111398"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T01:15:52Z"
+    },
     "1a2375700125cf244541": {
       "artifacts": {},
       "created_at": "2026-11-19T22:52:38Z",
@@ -13064,6 +13109,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-06T17:40:58Z"
+    },
+    "42af254d0415200fb9c9": {
+      "artifacts": {},
+      "created_at": "2026-12-29T01:15:52Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111393,
+      "job_id": "42af254d0415200fb9c9",
+      "last_seen_at": "2026-12-29T01:15:52Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Manage Members - Couldn't invite new member on a private domain",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111393"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T01:15:52Z"
     },
     "42b8ab2f8f06e5eab1c3": {
       "artifacts": {},
@@ -21566,6 +21656,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-20T20:19:45Z"
+    },
+    "6fe12b7af49691d6b5ec": {
+      "artifacts": {},
+      "created_at": "2026-12-29T01:15:51Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T01:15:51Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T01:15:51Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111377,
+      "job_id": "6fe12b7af49691d6b5ec",
+      "last_seen_at": "2026-12-29T01:15:51Z",
+      "latest": {
+        "bounty": {
+          "amount": 250.0,
+          "currency": "$",
+          "pattern": "\"$250\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Help Wanted"
+        ],
+        "score": 56,
+        "title": "[$250] Bill - Creating a bill offline from Spend does not show the pending bill in the Bills list",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111377"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T01:15:51Z"
     },
     "7004659b0f890a6db39d": {
       "artifacts": {},
@@ -33172,6 +33308,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-05T17:48:41Z"
     },
+    "abef33307fc9b8fca0ca": {
+      "artifacts": {},
+      "created_at": "2026-12-29T01:15:52Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111365,
+      "job_id": "abef33307fc9b8fca0ca",
+      "last_seen_at": "2026-12-29T01:15:52Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Expense - Calendar still opens after clicking browser back button while calendar is opened",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111365"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T01:15:52Z"
+    },
     "ac4979de3395468d17a4": {
       "artifacts": {},
       "created_at": "2026-12-23T15:59:46Z",
@@ -34270,6 +34451,50 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-15T18:42:47Z"
+    },
+    "b447a0947b1222d869a5": {
+      "artifacts": {},
+      "created_at": "2026-12-29T01:15:52Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111374,
+      "job_id": "b447a0947b1222d869a5",
+      "last_seen_at": "2026-12-29T01:15:52Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 48,
+        "title": "[$175] Exchange rate on an expense stays on the old currency's rate after changing currency",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111374"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T01:15:52Z"
     },
     "b45a253884f63e7ac08e": {
       "artifacts": {},
@@ -45673,6 +45898,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-01T23:24:12Z"
     },
+    "e4a8f00b84b812dd8f05": {
+      "artifacts": {},
+      "created_at": "2026-12-29T01:15:52Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T01:15:52Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111385,
+      "job_id": "e4a8f00b84b812dd8f05",
+      "last_seen_at": "2026-12-29T01:15:52Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Dynamics 365 Business Central - 'NoEnvironment: Environment does not exist' error",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111385"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T01:15:52Z"
+    },
     "e4b23433255ef87cae48": {
       "artifacts": {},
       "created_at": "2026-11-18T01:42:02Z",
@@ -51414,6 +51684,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-29T01:01:51Z",
+  "updated_at": "2026-12-29T01:15:52Z",
   "version": 2
 }
