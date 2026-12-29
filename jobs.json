@@ -19626,24 +19626,26 @@
       ],
       "issue_number": 111158,
       "job_id": "66b8b1c29cc543953bd2",
-      "last_seen_at": "2026-12-24T07:31:49Z",
+      "last_seen_at": "2026-12-29T08:22:51Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 53,
-        "title": "[$175] Expense - Split preview stuck on Scanning with network failures",
+        "score": 68,
+        "title": "[$250] Expense - Split preview stuck on Scanning with network failures",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/111158"
       },
@@ -29426,6 +29428,50 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-09T20:49:50Z"
+    },
+    "95e4f7084b2e729cfee1": {
+      "artifacts": {},
+      "created_at": "2026-12-29T08:22:51Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:22:51Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T08:22:51Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111422,
+      "job_id": "95e4f7084b2e729cfee1",
+      "last_seen_at": "2026-12-29T08:22:51Z",
+      "latest": {
+        "bounty": {
+          "amount": 100.0,
+          "currency": "$",
+          "pattern": "\"$100\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "Weekly"
+        ],
+        "score": 44,
+        "title": "[$100] Web - Google Tag Manager retains closed screens in memory",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111422"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T08:22:51Z"
     },
     "95e99d0e209dcd8dd2a2": {
       "artifacts": {},
@@ -40177,6 +40223,47 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-15T10:02:51Z"
     },
+    "c5fdc5fe5aa573d82589": {
+      "artifacts": {},
+      "created_at": "2026-12-29T08:22:51Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:22:51Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T08:22:51Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111420,
+      "job_id": "c5fdc5fe5aa573d82589",
+      "last_seen_at": "2026-12-29T08:22:51Z",
+      "latest": {
+        "bounty": {
+          "amount": 100.0,
+          "currency": "$",
+          "pattern": "\"$100\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [],
+        "score": 44,
+        "title": "[$100] Workspace members — Speed up approver validation during CSV imports",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111420"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T08:22:51Z"
+    },
     "c5fff5d6ec6f63db4d60": {
       "artifacts": {},
       "created_at": "2026-11-06T22:23:26Z",
@@ -46084,6 +46171,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-07T16:37:38Z"
     },
+    "e5851895763247ec253c": {
+      "artifacts": {},
+      "created_at": "2026-12-29T08:22:51Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:22:51Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-29T08:22:51Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111409,
+      "job_id": "e5851895763247ec253c",
+      "last_seen_at": "2026-12-29T08:22:51Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Apps - Expenses - Receipt previews appear only after SmartScanning finishes",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111409"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-29T08:22:51Z"
+    },
     "e5b9d377629e09329226": {
       "artifacts": {},
       "created_at": "2026-10-30T17:12:18Z",
@@ -51689,6 +51821,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-29T08:01:59Z",
+  "updated_at": "2026-12-29T08:22:52Z",
   "version": 2
 }
