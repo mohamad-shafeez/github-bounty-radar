@@ -3674,6 +3674,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-19T07:19:27Z"
     },
+    "128d357d4eb238604d1d": {
+      "artifacts": {},
+      "created_at": "2026-12-30T09:58:41Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-30T09:58:41Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-30T09:58:41Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111566,
+      "job_id": "128d357d4eb238604d1d",
+      "last_seen_at": "2026-12-30T09:58:41Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] [Auto] - Reports - Missing action in report after archive the Workspace",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111566"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-30T09:58:41Z"
+    },
     "12b661c95acdc06ce13c": {
       "artifacts": {},
       "created_at": "2026-12-02T18:20:45Z",
@@ -45066,6 +45111,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-11T09:28:25Z"
     },
+    "d99bd5881c9666b1f408": {
+      "artifacts": {},
+      "created_at": "2026-12-30T09:58:41Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-30T09:58:41Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-30T09:58:41Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111564,
+      "job_id": "d99bd5881c9666b1f408",
+      "last_seen_at": "2026-12-30T09:58:41Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Report Title - Input box continues expanding beyond 4 lines",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111564"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-30T09:58:41Z"
+    },
     "da84293eb196b3221379": {
       "artifacts": {},
       "created_at": "2026-10-19T17:18:48Z",
@@ -52529,6 +52619,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-30T09:55:08Z",
+  "updated_at": "2026-12-30T09:58:42Z",
   "version": 2
 }
