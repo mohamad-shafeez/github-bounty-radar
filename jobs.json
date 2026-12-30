@@ -2126,6 +2126,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T19:18:06Z"
     },
+    "0b4b5787d887a8565331": {
+      "artifacts": {},
+      "created_at": "2026-12-30T02:51:02Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-30T02:51:02Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-30T02:51:02Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111539,
+      "job_id": "0b4b5787d887a8565331",
+      "last_seen_at": "2026-12-30T02:51:02Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] [Sentry: APP-78K / APP-86H] iOS app hang at launch: Group-IB SDK reads connected accessories on the main thread",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111539"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-30T02:51:02Z"
+    },
     "0b71dbc8851b0eabd3cd": {
       "artifacts": {},
       "created_at": "2026-11-10T23:31:17Z",
@@ -29769,12 +29814,12 @@
       ],
       "issue_number": 111422,
       "job_id": "95e4f7084b2e729cfee1",
-      "last_seen_at": "2026-12-29T08:22:51Z",
+      "last_seen_at": "2026-12-30T02:51:02Z",
       "latest": {
         "bounty": {
-          "amount": 100.0,
+          "amount": 175.0,
           "currency": "$",
-          "pattern": "\"$100\" inside square brackets in title",
+          "pattern": "\"$175\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
@@ -29782,10 +29827,10 @@
           "Reviewing",
           "Weekly"
         ],
-        "score": 44,
-        "title": "[$100] Web - Google Tag Manager retains closed screens in memory",
+        "score": 38,
+        "title": "[$175] Web - Google Tag Manager retains closed screens in memory",
         "trigger": [
-          "new_issue"
+          "bounty_increased"
         ],
         "url": "https://github.com/Expensify/App/issues/111422"
       },
@@ -39242,6 +39287,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-18T02:11:54Z"
+    },
+    "bfdbfc618be8cfd0660b": {
+      "artifacts": {},
+      "created_at": "2026-12-30T02:51:02Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-30T02:51:02Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-30T02:51:02Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111538,
+      "job_id": "bfdbfc618be8cfd0660b",
+      "last_seen_at": "2026-12-30T02:51:02Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] [Sentry: APP-QR6] TypeError: Cannot read properties of undefined (reading 'backTo') in SearchHoldReasonPage",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111538"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-30T02:51:02Z"
     },
     "bfe8d4bcf31ddc782efe": {
       "artifacts": {},
@@ -52434,6 +52524,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-30T02:44:45Z",
+  "updated_at": "2026-12-30T02:51:02Z",
   "version": 2
 }
