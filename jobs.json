@@ -7350,6 +7350,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-21T10:01:37Z"
     },
+    "23de095e16db6d6da74d": {
+      "artifacts": {},
+      "created_at": "2026-12-31T10:43:08Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T10:43:08Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T10:43:08Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111708,
+      "job_id": "23de095e16db6d6da74d",
+      "last_seen_at": "2026-12-31T10:43:08Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 53,
+        "title": "[$175] Hybrid-Admin replace receipt on approved report, employee only see thenew when expand receipt",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111708"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T10:43:08Z"
+    },
     "2497d98eca7e6af1b6c0": {
       "artifacts": {},
       "created_at": "2026-11-13T22:10:23Z",
@@ -13201,6 +13246,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-09T20:49:51Z"
+    },
+    "41285010cb565225e888": {
+      "artifacts": {},
+      "created_at": "2026-12-31T10:43:08Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T10:43:08Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T10:43:08Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111713,
+      "job_id": "41285010cb565225e888",
+      "last_seen_at": "2026-12-31T10:43:08Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] Agent copilot 3-dot is highlighted even though not selected",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111713"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T10:43:08Z"
     },
     "412ed54800011e989616": {
       "artifacts": {},
@@ -52962,6 +53052,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-31T10:40:27Z",
+  "updated_at": "2026-12-31T10:43:08Z",
   "version": 2
 }
