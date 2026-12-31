@@ -9442,6 +9442,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-07T03:50:15Z"
     },
+    "2f5aa903c5f66e4be610": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111729,
+      "job_id": "2f5aa903c5f66e4be610",
+      "last_seen_at": "2026-12-31T23:36:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] [Sentry: APP-QTH / APP-KCN] Parent action does not exist thrown from Hold in useHoldRejectActions",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111729"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:44Z"
+    },
     "2fc4a1dd7e3c0b5a992d": {
       "artifacts": {},
       "created_at": "2026-12-09T12:35:45Z",
@@ -17888,6 +17933,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-16T14:12:43Z"
     },
+    "5a2620c0f233c245498b": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:42Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111743,
+      "job_id": "5a2620c0f233c245498b",
+      "last_seen_at": "2026-12-31T23:36:42Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Sentry: APP-QBP / APP-HZ1] Web hover updates exceed React maximum update depth in SearchReport",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111743"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:42Z"
+    },
     "5b55f3f8aae6de42233f": {
       "artifacts": {},
       "created_at": "2026-11-02T02:48:58Z",
@@ -18381,6 +18471,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-07T14:17:47Z"
+    },
+    "5d54a457a9a2b9acd91f": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:43Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:43Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:43Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111748,
+      "job_id": "5d54a457a9a2b9acd91f",
+      "last_seen_at": "2026-12-31T23:36:43Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] [Sentry: APP-QA8] Camera metadata exception crashes receipt scan",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111748"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:43Z"
     },
     "5de05bce2f7511444adb": {
       "artifacts": {},
@@ -19702,6 +19837,50 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-10T14:34:50Z"
     },
+    "63f8260105a433081c6c": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:42Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 108358,
+      "job_id": "63f8260105a433081c6c",
+      "last_seen_at": "2026-12-31T23:36:42Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily"
+        ],
+        "score": 57,
+        "title": "[$175] [Sentry: APP-PSE] TrackExpense rejects ZIP receipts that the app accepts as valid",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/108358"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:42Z"
+    },
     "64019f9bedf9b1b400dd": {
       "artifacts": {},
       "created_at": "2026-10-20T14:57:52Z",
@@ -20389,6 +20568,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-08T14:52:03Z"
+    },
+    "67428cac0846cf2fd3e3": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:43Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:43Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:43Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111744,
+      "job_id": "67428cac0846cf2fd3e3",
+      "last_seen_at": "2026-12-31T23:36:43Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] [Sentry: APP-QCC] Unhandled SecurityError accessing sound cache",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111744"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:43Z"
     },
     "6762318f8695b8c28fb4": {
       "artifacts": {},
@@ -23934,6 +24158,52 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-07T19:23:24Z"
+    },
+    "77a8cf15cd42968f83d1": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111702,
+      "job_id": "77a8cf15cd42968f83d1",
+      "last_seen_at": "2026-12-31T23:36:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Engineering",
+          "Daily",
+          "Bug"
+        ],
+        "score": 43,
+        "title": "[$175] Report - The modal displays \"Pay with x1414\" when trying to pay a non-reimbursable report",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111702"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:44Z"
     },
     "77d684faf883439a20c3": {
       "artifacts": {},
@@ -28386,6 +28656,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-22T02:56:32Z"
+    },
+    "8f43b1681b71104ea217": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:42Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111730,
+      "job_id": "8f43b1681b71104ea217",
+      "last_seen_at": "2026-12-31T23:36:42Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Sentry: APP-QT4 / APP-NM2] _.some is not a function in OldDot _showReviewPrompt",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111730"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:42Z"
     },
     "8f47861bcc734770cc42": {
       "artifacts": {},
@@ -32859,6 +33174,51 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-22T15:23:38Z"
     },
+    "a2d55bb7bb06729ea5cb": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:42Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111747,
+      "job_id": "a2d55bb7bb06729ea5cb",
+      "last_seen_at": "2026-12-31T23:36:42Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] [Sentry: APP-QD3] GPS distance submits TrackExpense with only one waypoint",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111747"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:42Z"
+    },
     "a3685f48eb067efa55a2": {
       "artifacts": {},
       "created_at": "2026-10-13T10:37:56Z",
@@ -35324,6 +35684,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-15T18:42:47Z"
+    },
+    "b41e593c68cc72c33b53": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:43Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:43Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:43Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111746,
+      "job_id": "b41e593c68cc72c33b53",
+      "last_seen_at": "2026-12-31T23:36:43Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] [Sentry: APP-QCC] Unhandled SecurityError accessing sound cache",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111746"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:43Z"
     },
     "b447a0947b1222d869a5": {
       "artifacts": {},
@@ -38444,24 +38849,23 @@
       ],
       "issue_number": 96327,
       "job_id": "b9ce0343a8c3e3e33531",
-      "last_seen_at": "2026-10-23T22:09:38Z",
+      "last_seen_at": "2026-12-31T23:36:41Z",
       "latest": {
         "bounty": {
-          "amount": 250.0,
+          "amount": 500.0,
           "currency": "$",
-          "pattern": "\"$250\" inside square brackets in title",
+          "pattern": "\"$500\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
-          "Reviewing",
           "External",
-          "Monthly"
+          "Daily"
         ],
-        "score": 72,
-        "title": "[$250] Refactor highlight mechanism",
+        "score": 65,
+        "title": "[Due for payment 2027-01-06] [$500] Refactor highlight mechanism",
         "trigger": [
-          "opportunity_label_added"
+          "bounty_increased"
         ],
         "url": "https://github.com/Expensify/App/issues/96327"
       },
@@ -39600,6 +40004,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-08T20:12:00Z"
+    },
+    "bef6a64642c6b12cc7aa": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:43Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:43Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:43Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111749,
+      "job_id": "bef6a64642c6b12cc7aa",
+      "last_seen_at": "2026-12-31T23:36:43Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 55,
+        "title": "[$175] [Sentry: APP-QAJ / APP-PVA] OldDot list crashes checking row deletability",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111749"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:43Z"
     },
     "bf37375289031255d7e8": {
       "artifacts": {},
@@ -43006,6 +43455,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-18T02:11:53Z"
+    },
+    "cf06272700a49f743cb6": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:42Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:42Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111742,
+      "job_id": "cf06272700a49f743cb6",
+      "last_seen_at": "2026-12-31T23:36:42Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] [Sentry: APP-QD5 / APP-QD6 / APP-PWP / APP-PWN] useEffectEvent throws during date-field focus changes",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111742"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:42Z"
     },
     "cf31bd5c712eb5c3f69d": {
       "artifacts": {},
@@ -48099,6 +48593,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-27T18:20:58Z"
     },
+    "e7f7e4b859941bf6dbab": {
+      "artifacts": {},
+      "created_at": "2026-12-31T23:36:44Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T23:36:44Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2026-12-31T23:36:44Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111722,
+      "job_id": "e7f7e4b859941bf6dbab",
+      "last_seen_at": "2026-12-31T23:36:44Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Task"
+        ],
+        "score": 50,
+        "title": "[$175] perf: Show the stored sharp receipt while the full photo loads in the wide panel",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111722"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T23:36:44Z"
+    },
     "e8127ee06aaaa61ad868": {
       "artifacts": {},
       "created_at": "2026-11-19T22:52:37Z",
@@ -53113,6 +53653,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-31T23:29:33Z",
+  "updated_at": "2026-12-31T23:36:44Z",
   "version": 2
 }
