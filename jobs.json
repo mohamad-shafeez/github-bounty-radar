@@ -7144,24 +7144,26 @@
       ],
       "issue_number": 108592,
       "job_id": "22449ab72c2e41167789",
-      "last_seen_at": "2026-12-02T18:20:45Z",
+      "last_seen_at": "2026-12-31T18:13:22Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 50,
-        "title": "[$175] BA-Unexpected error occurred for Onfido credentials after confirm personal information page",
+        "score": 68,
+        "title": "[$250] BA-Unexpected error occurred for Onfido credentials after confirm personal information page",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/108592"
       },
@@ -48870,6 +48872,53 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-12-24T01:23:11Z"
     },
+    "ed5436fbfd6e8797f1de": {
+      "artifacts": {},
+      "created_at": "2026-12-31T18:13:22Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-31T18:13:22Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "opportunity_label_added"
+          ]
+        },
+        {
+          "at": "2026-12-31T18:13:22Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111200,
+      "job_id": "ed5436fbfd6e8797f1de",
+      "last_seen_at": "2026-12-31T18:13:22Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Weekly",
+          "Design",
+          "Bug"
+        ],
+        "score": 48,
+        "title": "[$175] Android - Keyboard covers buttons and text when inviting members, creating a room, or editing a workspace policy",
+        "trigger": [
+          "opportunity_label_added"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111200"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2026-12-31T18:13:22Z"
+    },
     "ed68ff68f289a827b55f": {
       "artifacts": {},
       "created_at": "2026-11-24T06:18:56Z",
@@ -52578,24 +52627,26 @@
       ],
       "issue_number": 110655,
       "job_id": "fcb19833fb5677d16b93",
-      "last_seen_at": "2026-12-19T07:19:28Z",
+      "last_seen_at": "2026-12-31T18:13:22Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 53,
-        "title": "[$175] There is a slight delay in the animation loading on New Bank account page",
+        "score": 62,
+        "title": "[$250] There is a slight delay in the animation loading on New Bank account page",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/110655"
       },
@@ -53057,6 +53108,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2026-12-31T18:10:13Z",
+  "updated_at": "2026-12-31T18:13:22Z",
   "version": 2
 }
