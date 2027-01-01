@@ -31521,6 +31521,52 @@
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-10-06T23:48:04Z"
     },
+    "9aa3094242793a947fed": {
+      "artifacts": {},
+      "created_at": "2027-01-01T19:58:21Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2027-01-01T19:58:21Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2027-01-01T19:58:21Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111768,
+      "job_id": "9aa3094242793a947fed",
+      "last_seen_at": "2027-01-01T19:58:21Z",
+      "latest": {
+        "bounty": {
+          "amount": 70.0,
+          "currency": "$",
+          "pattern": "\"$70\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "Reviewing",
+          "External",
+          "Daily",
+          "Workflow Failure"
+        ],
+        "score": 44,
+        "title": "[$70] Investigate workflow job failing on main: lint / Oxlint check",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111768"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2027-01-01T19:58:21Z"
+    },
     "9ac2caf6eede4efbad05": {
       "artifacts": {},
       "created_at": "2026-12-29T16:38:50Z",
@@ -41745,6 +41791,51 @@
       "repo": "Expensify/App",
       "state": "PENDING_APPROVAL",
       "updated_at": "2026-11-06T22:23:26Z"
+    },
+    "c60f00c190731a252d54": {
+      "artifacts": {},
+      "created_at": "2027-01-01T19:58:21Z",
+      "decision": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2027-01-01T19:58:21Z",
+          "event": "DISCOVERED",
+          "trigger": [
+            "new_issue"
+          ]
+        },
+        {
+          "at": "2027-01-01T19:58:21Z",
+          "event": "PENDING_APPROVAL"
+        }
+      ],
+      "issue_number": 111773,
+      "job_id": "c60f00c190731a252d54",
+      "last_seen_at": "2027-01-01T19:58:21Z",
+      "latest": {
+        "bounty": {
+          "amount": 175.0,
+          "currency": "$",
+          "pattern": "\"$175\" inside square brackets in title",
+          "source": "title",
+          "status": "confirmed"
+        },
+        "labels": [
+          "External",
+          "Daily",
+          "Bug"
+        ],
+        "score": 59,
+        "title": "[$175] Member - The old approver displays in filter approver result list",
+        "trigger": [
+          "new_issue"
+        ],
+        "url": "https://github.com/Expensify/App/issues/111773"
+      },
+      "repo": "Expensify/App",
+      "state": "PENDING_APPROVAL",
+      "updated_at": "2027-01-01T19:58:21Z"
     },
     "c686278aa12ca37af013": {
       "artifacts": {},
@@ -53670,6 +53761,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2027-01-01T19:42:48Z",
+  "updated_at": "2027-01-01T19:58:22Z",
   "version": 2
 }
