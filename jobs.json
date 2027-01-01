@@ -7372,24 +7372,26 @@
       ],
       "issue_number": 111708,
       "job_id": "23de095e16db6d6da74d",
-      "last_seen_at": "2026-12-31T10:43:08Z",
+      "last_seen_at": "2027-01-01T03:59:29Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 53,
-        "title": "[$175] Hybrid-Admin replace receipt on approved report, employee only see thenew when expand receipt",
+        "score": 62,
+        "title": "[$250] Hybrid-Admin replace receipt on approved report, employee only see thenew when expand receipt",
         "trigger": [
-          "new_issue"
+          "bounty_increased",
+          "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/111708"
       },
@@ -53658,6 +53660,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2027-01-01T03:56:04Z",
+  "updated_at": "2027-01-01T03:59:29Z",
   "version": 2
 }
