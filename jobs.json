@@ -50916,25 +50916,25 @@
       ],
       "issue_number": 110614,
       "job_id": "f2fb87e8bb18ef1ba49f",
-      "last_seen_at": "2026-12-21T13:56:05Z",
+      "last_seen_at": "2027-01-02T01:04:50Z",
       "latest": {
         "bounty": {
-          "amount": 175.0,
+          "amount": 250.0,
           "currency": "$",
-          "pattern": "\"$175\" inside square brackets in title",
+          "pattern": "\"$250\" inside square brackets in title",
           "source": "title",
           "status": "confirmed"
         },
         "labels": [
           "External",
           "Daily",
-          "Overdue",
-          "Not a priority",
+          "Help Wanted",
           "Bug"
         ],
-        "score": 59,
-        "title": "[$175] [Exploratory] Split-After editing scan split the chat shows Fix badge, split removed after clearing cache",
+        "score": 62,
+        "title": "[$250] [Exploratory] Split-After editing scan split the chat shows Fix badge, split removed after clearing cache",
         "trigger": [
+          "bounty_increased",
           "opportunity_label_added"
         ],
         "url": "https://github.com/Expensify/App/issues/110614"
@@ -53766,6 +53766,6 @@
       "updated_at": "2026-12-16T03:07:23Z"
     }
   },
-  "updated_at": "2027-01-02T00:55:47Z",
+  "updated_at": "2027-01-02T01:04:50Z",
   "version": 2
 }
